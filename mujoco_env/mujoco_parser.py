@@ -1187,21 +1187,40 @@ class MuJoCoParserClass(object):
             height = int(height*h_monitor)
 
         time.sleep(1e-3)
-        self.viewer = MuJoCoMinimalViewer(
-            self.model,
-            self.data,
-            mode              = 'window',
-            title             = title,
-            width             = width,
-            height            = height,
-            hide_menus        = hide_menu,
-            maxgeom           = maxgeom,
-            perturbation      = perturbation,
-            n_fig             = n_fig,
-            use_rgb_overlay   = use_rgb_overlay,
-            loc_rgb_overlay   = loc_rgb_overlay,
-        )
-        self.viewer.ctx = mujoco.MjrContext(self.model,fontscale)
+        if os.environ.get('MUJOCO_GL', '').strip().lower() == 'egl':
+            # GPU offscreen rendering + OpenCV window.  Needed on remote
+            # desktops whose X server has no hardware OpenGL (xrdp, VNC, Xvfb),
+            # where a GLFW/GLX window falls back to slow software rendering.
+            from .egl_viewer import EGLViewer
+            self.viewer = EGLViewer(
+                self.model,
+                self.data,
+                title             = title,
+                width             = width,
+                height            = height,
+                maxgeom           = maxgeom,
+                fontscale         = fontscale,
+                use_rgb_overlay   = use_rgb_overlay,
+                loc_rgb_overlay   = loc_rgb_overlay,
+            )
+        else:
+            self.viewer = MuJoCoMinimalViewer(
+                self.model,
+                self.data,
+                mode              = 'window',
+                title             = title,
+                width             = width,
+                height            = height,
+                hide_menus        = hide_menu,
+                maxgeom           = maxgeom,
+                perturbation      = perturbation,
+                n_fig             = n_fig,
+                use_rgb_overlay   = use_rgb_overlay,
+                loc_rgb_overlay   = loc_rgb_overlay,
+            )
+        # Reuse the active GL context: replacing it can destroy resources owned
+        # by the newly created context when the previous context is collected.
+        mujoco.mjr_changeFont(fontscale, self.viewer.ctx)
         
         # Set viewer
         self.set_viewer(
@@ -2151,6 +2170,9 @@ class MuJoCoParserClass(object):
         """
             Get RGB of fixed cam
         """
+        # EGL viewer renders through the GPU with its own offscreen context.
+        if hasattr(self.viewer,'get_camera_rgb'):
+            return self.viewer.get_camera_rgb(cam_name)
         # Parse camera information
         cam_idx  = self.cam_names.index(cam_name)
         cam      = self.cams[cam_idx]

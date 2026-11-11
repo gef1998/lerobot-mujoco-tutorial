@@ -7,3 +7,12 @@ omy_pnp
 .venv
 wandb
 omy_pnp_language
+
+# Local migration/verification outputs (keep original bundled data tracked)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+demo_data_example_v3*/
+demo_data_v3_*/
+core
+core.*

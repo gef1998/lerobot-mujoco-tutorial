@@ -1,4 +1,6 @@
 # LeRobot Tutorial with MuJoCo
+
+> **Local v3 upgrade:** This checkout now uses LeRobot **0.6.1**, Python **3.12**, and dataset format **v3.0**. Start with [MIGRATION_V3.md](MIGRATION_V3.md) for the current installation, collection, conversion, training and deployment commands. The historical instructions below describe the upstream 2025 version; its Python 3.10 pins, v2.1 data examples and old checkpoints are not the upgraded workflow.
 This repository contains minimal examples for collecting demonstration data and training (or fine-tuning) vision language action models on custom datasets. 
 
 ## Table of Contents

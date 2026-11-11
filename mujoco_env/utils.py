@@ -614,29 +614,24 @@ def add_title_to_img(img,text='Title',margin_top=30,color=(0,0,0),font_size=20,r
     """
     Add title to image
     """
-    # Resize
-    img_copied = img.copy()
-    if resize:
-        img_copied = cv2.resize(img_copied,shape,interpolation=cv2.INTER_NEAREST)
-    # Convert to PIL image
-    pil_img = Image.fromarray(img_copied)# 
-    width, height = pil_img.size
+    # Resize.  This runs on every teleop frame, so it is done with OpenCV only:
+    # going through PIL (font lookup, textbbox, Image.new/paste) costs ~3 ms per
+    # call versus ~0.3 ms here, and the teleop loop has a 50 ms budget.
+    img = np.asarray(img)
+    if resize and img.shape[:2] != (shape[1], shape[0]):
+        img = cv2.resize(img, shape, interpolation=cv2.INTER_NEAREST)
+    if img.ndim == 2:
+        img = cv2.cvtColor(img, cv2.COLOR_GRAY2RGB)
+    height, width = img.shape[:2]
     new_height = margin_top + height
-    # Create new image with top margin
-    new_img = Image.new("RGB", (width, new_height),color=(255,255,255))
-    # Paste the original image
-    new_img.paste(pil_img, (0, margin_top))
-    # Draw text
-    draw = ImageDraw.Draw(new_img)
-    font = ImageFont.load_default(size=font_size)
-    bbox = draw.textbbox((0,0),text,font=font)
-    # Center text
-    text_width  = bbox[2] - bbox[0]
-    text_height = bbox[3] - bbox[1]
-    x = (width - text_width) // 2
-    y = (margin_top - text_height) // 2
-    # Draw text
-    draw.text((x, y), text, font=font, fill=color)
-    img_with_title = np.array(new_img)
-    # Return
-    return img_with_title
+    new_img = np.full((new_height, width, 3), 255, np.uint8)
+    new_img[margin_top:] = img
+    # Centered title text.  font_size is in pixels, as with the PIL default font.
+    scale = font_size / 30.0
+    thickness = max(1, int(round(scale)))
+    text_size, _baseline = cv2.getTextSize(text, cv2.FONT_HERSHEY_SIMPLEX, scale, thickness)
+    x = (width - text_size[0]) // 2
+    y = (margin_top + text_size[1]) // 2
+    cv2.putText(new_img, text, (x, y), cv2.FONT_HERSHEY_SIMPLEX, scale,
+                tuple(int(c) for c in color[::-1]), thickness, cv2.LINE_AA)
+    return new_img

@@ -1,11 +1,14 @@
-mujoco==3.1.6
+# Python 3.12+. Reuse /data/amax/lerobot_ws/env locally.
+# Exact upgraded LeRobot revision, with dataset and ACT training dependencies.
+lerobot[dataset] @ git+https://github.com/huggingface/lerobot.git@7e241bd630a3719a56157a497ce5d08f244784f1
+mujoco>=3.1.6,<4
 pyautogui
+# GPU offscreen (EGL) viewer used by default: OpenCV shows the frames and
+# python-xlib reads the keyboard without a GLFW window.
+opencv-python
+python-xlib
 matplotlib
 scipy
-safetensors==0.5.3
-datasets==3.4.1
-torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
-torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
-torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
-transformers==4.50.3
-git+https://github.com/huggingface/lerobot.git@10b7b3532543b4adfb65760f02a49b4c537afde7#egg=lerobot
+jupyterlab
+ipykernel
+# For PI0/SmolVLA, install the matching optional extra from this SAME revision.
