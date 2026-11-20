@@ -1,0 +1,43 @@
+<mujoco model="Piper X Tabletop">
+    <!-- Memory? -->
+    <size memory="500M"/>
+
+    <!-- Default options -->
+    <option integrator="RK4" noslip_iterations="20" />
+    <default>
+        <joint armature="0.1" damping="0.1" />
+        <default class="visual_only">
+            <geom type="mesh" contype="0" conaffinity="0" group="2" />
+        </default>
+        <default class="no_visual_collision">
+            <!-- visual group of 'collision' should be 3 to not render -->
+            <geom type="capsule" solimp=".9 .99 .001" solref=".015 1" group="3" />
+        </default>
+        <default class="visual_collision">
+            <geom type="mesh" solimp=".9 .99 .001" solref=".015 1" group="2" />
+        </default>
+    </default>
+
+    <!-- Sky and floor -->
+    <include file="./tabletop/object/floor_isaac_style.xml" />
+
+    <!-- Table -->
+    <include file="./piper_x/tabletop.xml" />
+
+    <!-- AgileX Piper X -->
+    <include file="./piper_x/piper_x.xml" />
+
+    <include file="./piper_x/apple.xml"/>
+    <include file="./objaverse/plate_11/model_new.xml"/>
+
+
+    <!-- Fixed external camera: robot right side (-Y), slightly behind (-X).
+         Desk z=0.8 m; camera is 0.55 m above the desk, aimed at [0.31,0,0.86].
+         Keep this calibration fixed between collection, training and rollout. -->
+    <worldbody>
+        <body name="camera" pos="0.0 -0.25 1.8">
+            <camera name="agentview" pos="0 0 0" xyaxes="0 -1 0 0.866025 0 0.5" fovy="50" />
+        </body>
+    </worldbody>
+
+</mujoco>

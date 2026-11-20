@@ -16,3 +16,8 @@ demo_data_example_v3*/
 demo_data_v3_*/
 core
 core.*
+
+# User-collected demonstrations and local integration tests
+demo_data_piper_x*/
+demo_data_omy*/
+verification_runs/

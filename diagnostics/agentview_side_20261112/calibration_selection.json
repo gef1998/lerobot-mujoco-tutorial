@@ -1,0 +1,63 @@
+{
+  "backup": "/tmp/piper_before_agentview_side_20261112_175520",
+  "chosen": {
+    "name": "rear_right_low",
+    "position": [
+      -0.15,
+      -0.7,
+      1.35
+    ],
+    "target": [
+      0.31,
+      0.0,
+      0.86
+    ],
+    "fovy": 50,
+    "metrics": [
+      {
+        "seed": 0,
+        "mug_px": 2696,
+        "plate_px": 6107,
+        "mug_visible_fraction": 0.9985185185185185,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 42,
+        "mug_px": 2324,
+        "plate_px": 5017,
+        "mug_visible_fraction": 0.9797639123102867,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 7,
+        "mug_px": 1650,
+        "plate_px": 9175,
+        "mug_visible_fraction": 0.9166666666666666,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 3,
+        "mug_px": 2981,
+        "plate_px": 5069,
+        "mug_visible_fraction": 0.9983255190890824,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 11,
+        "mug_px": 2454,
+        "plate_px": 3214,
+        "mug_visible_fraction": 0.9971556277935798,
+        "plate_visible_fraction": 0.8743199129488575
+      }
+    ],
+    "xyaxes": [
+      0.8357054797012741,
+      -0.5491778866608372,
+      0.0,
+      0.27730189429243046,
+      0.4219811434884812,
+      0.863154432278479
+    ]
+  },
+  "shared_table_sha256": "fe0ec9590665a9658c5e735c97a780b421a8fb36f6afbefb6780e12c211bca6c"
+}

@@ -1,0 +1,20 @@
+<mujoco model="piper_x_apple">
+  <!-- Reuse the repository's textured YCB apple, dimensions about 75 x 75 x 72 mm.
+       The body origin is near the bottom of the original mesh. A single convex
+       collision hull supplies 150 g mass; there is no artificial support box. -->
+  <asset>
+    <texture name="piper_apple_texture" type="2d" file="../tabletop/mesh/ycb-apple.png"/>
+    <material name="piper_apple_material" texture="piper_apple_texture" specular="0.25" shininess="0.3"/>
+    <mesh name="piper_apple_mesh" file="../tabletop/mesh/ycb-apple.obj"/>
+  </asset>
+  <worldbody>
+    <body name="body_obj_apple">
+      <freejoint name="apple_freejoint"/>
+      <geom name="apple_visual" type="mesh" mesh="piper_apple_mesh"
+            material="piper_apple_material" contype="0" conaffinity="0" density="0" group="2"/>
+      <geom name="apple_collision" type="mesh" mesh="piper_apple_mesh" mass="0.15"
+            friction="0.95 0.01 0.001" condim="6" solref="0.01 1" solimp="0.95 0.99 0.001"
+            group="3" rgba="0 0 0 0"/>
+    </body>
+  </worldbody>
+</mujoco>

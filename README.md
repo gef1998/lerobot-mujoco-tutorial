@@ -315,3 +315,8 @@ wandb:
 - The [MuJoco Parser Class](./mujoco_env/mujoco_parser.py) is modified from [yet-another-mujoco-tutorial](https://github.com/sjchoi86/yet-another-mujoco-tutorial-v3). 
 - We refer to original tutorials from [lerobot examples](https://github.com/huggingface/lerobot/tree/main/examples).  
 - The assets for plate and mug is from [Objaverse](https://objaverse.allenai.org/).
+
+## PiperX 仿真流程
+
+PiperX 杯子放盘任务的采集、ACT 训练和 MuJoCo 部署说明见 [PIPERX_GUIDE.md](PIPERX_GUIDE.md)。
+统一入口为 `python tutorial_cli.py`，各子命令支持 `--robot piper_x`；回放和部署支持 `--headless`。

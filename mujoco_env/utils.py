@@ -1,5 +1,4 @@
 import os
-import pyautogui
 import sys
 import time
 import numpy as np
@@ -92,20 +91,23 @@ def get_colors(n_color=10,cmap_name='gist_rainbow',alpha=1.0):
         colors[idx] = color
     return colors
 
-def sample_xyzs(n_sample=1,x_range=[0,1],y_range=[0,1],z_range=[0,1],min_dist=0.1,xy_margin=0.0):
+def sample_xyzs(n_sample=1,x_range=[0,1],y_range=[0,1],z_range=[0,1],min_dist=0.1,xy_margin=0.0,rng=None):
     """
         Sample a point in three dimensional space with the minimum distance between points
     """
+    rng = np.random if rng is None else rng
     xyzs = np.zeros((n_sample,3))
     for p_idx in range(n_sample):
-        while True:
-            x_rand = np.random.uniform(low=x_range[0]+xy_margin,high=x_range[1]-xy_margin)
-            y_rand = np.random.uniform(low=y_range[0]+xy_margin,high=y_range[1]-xy_margin)
-            z_rand = np.random.uniform(low=z_range[0],high=z_range[1])
+        for attempt in range(10000):
+            x_rand = rng.uniform(low=x_range[0]+xy_margin,high=x_range[1]-xy_margin)
+            y_rand = rng.uniform(low=y_range[0]+xy_margin,high=y_range[1]-xy_margin)
+            z_rand = rng.uniform(low=z_range[0],high=z_range[1])
             xyz = np.array([x_rand,y_rand,z_rand])
             if p_idx == 0: break
             devc = cdist(xyz.reshape((-1,3)),xyzs[:p_idx,:].reshape((-1,3)),'euclidean')
             if devc.min() > min_dist: break # minimum distance between objects
+        else:
+            raise ValueError('Cannot sample separated objects within the requested ranges')
         xyzs[p_idx,:] = xyz
     return xyzs
 
@@ -405,8 +407,10 @@ def get_monitor_size():
     """ 
         Get monitor size
     """
-    w,h = pyautogui.size()
-    return w,h
+    if os.environ.get('MUJOCO_HEADLESS') == '1' or not os.environ.get('DISPLAY'):
+        return 1400, 1000
+    import pyautogui
+    return tuple(pyautogui.size())
     
 def get_xml_string_from_path(xml_path):
     # Parse the XML file

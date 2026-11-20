@@ -1,0 +1,17 @@
+{
+  "cause": "PiperX environment file had cup hooks while the scene loaded an apple",
+  "home_p_preserved": [
+    0.3,
+    0,
+    0.97
+  ],
+  "qt_font_dir": "/usr/share/fonts/truetype/dejavu",
+  "checks": [
+    "real Qt/EGL window on private Xvfb",
+    "synthetic GUI collection saved 1 episode",
+    "constructor reset failure closes renderers",
+    "task/scene mismatch fails before opening viewer"
+  ],
+  "unittest_passed": 7,
+  "backup": "/tmp/piper_before_apple_startup_fix_20261120_140134"
+}

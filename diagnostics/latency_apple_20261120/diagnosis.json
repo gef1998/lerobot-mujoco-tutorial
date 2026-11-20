@@ -1,0 +1,26 @@
+{
+  "purpose": "Read-only latency diagnosis of current apple collection; production process/settings untouched",
+  "active_collection_pid_at_start": 2564792,
+  "active_translation_step_m": 0.002,
+  "active_renderer_backend": "EGL, NVIDIA RTX 4090 on GPU 0",
+  "control_hz": 20,
+  "control_poll_phase_wait_ms": [
+    0,
+    50
+  ],
+  "network_ping_rtt_ms": {
+    "min": 6,
+    "mean": 13,
+    "max": 17
+  },
+  "measurement_boundary": "Private Xvfb GUI with real collect, synthetic input, real temporary dataset serialization; excludes RDP input transit, encoder, network, client decode/display. Small response samples (6 per 180-frame sparse run).",
+  "causal_friction_check": "2 mm isolated command at home: frictionloss .3 causes steady TCP movement .83-1.01 mm; .05 gives 1.71-1.80 mm; 0 gives 1.95-1.96 mm. Runtime changes only in separate diagnostic model.",
+  "current_frame_work_ms_mean": 37.42,
+  "current_frame_work_ms_p95": 51.41,
+  "current_sampled_input_to_frame_ms_mean": 43.07,
+  "opencv_threads_default": 48,
+  "opencv_threads_tested": 1,
+  "opencv_threads1_frame_work_ms_mean": 35.76,
+  "opencv_threads1_frame_work_ms_p95": 44.25,
+  "model_sha256": "595751d253c864a6381a9b4088e1689057dfdb5ed3207616b363a469d35ebd35"
+}

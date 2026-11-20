@@ -1,0 +1,32 @@
+ACTION_COLUMN_TYPE Column
+BASELINE_PROFILE
+         12389 function calls (11723 primitive calls) in 0.081 seconds
+
+   Ordered by: cumulative time
+   List reduced from 233 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.081    0.081 /data/amax/lerobot_ws/lerobot/src/lerobot/datasets/lerobot_dataset.py:495(__getitem__)
+        1    0.000    0.000    0.081    0.081 /data/amax/lerobot_ws/lerobot/src/lerobot/datasets/dataset_reader.py:312(get_item)
+        4    0.000    0.000    0.079    0.020 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/arrow_dataset.py:3152(__getitem__)
+        3    0.000    0.000    0.076    0.025 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/arrow_dataset.py:3124(_getitem)
+        3    0.000    0.000    0.076    0.025 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/formatting/formatting.py:621(format_table)
+        3    0.000    0.000    0.076    0.025 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/formatting/formatting.py:409(__call__)
+        2    0.000    0.000    0.075    0.038 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/formatting/formatting.py:538(format_batch)
+        1    0.000    0.000    0.073    0.073 /tmp/profile_act_data_20261120.py:21(measured)
+        1    0.000    0.000    0.073    0.073 /data/amax/lerobot_ws/lerobot/src/lerobot/datasets/dataset_reader.py:253(_query_hf_dataset)
+        1    0.002    0.002    0.070    0.070 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/arrow_dataset.py:686(__getitem__)
+        2    0.000    0.000    0.052    0.026 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/formatting/formatting.py:233(decode_batch)
+        2    0.000    0.000    0.052    0.026 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/features/features.py:2237(decode_batch)
+       22    0.000    0.000    0.052    0.002 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/features/features.py:1465(decode_nested_example)
+       22    0.000    0.000    0.052    0.002 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/datasets/features/image.py:139(decode_example)
+       66    0.000    0.000    0.049    0.001 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/PIL/ImageFile.py:291(load)
+       33    0.047    0.001    0.047    0.001 {method 'decode' of 'ImagingDecoder' objects}
+        2    0.000    0.000    0.023    0.011 /data/amax/lerobot_ws/lerobot/src/lerobot/datasets/io_utils.py:266(hf_transform_to_torch)
+       22    0.000    0.000    0.022    0.001 /data/amax/lerobot_ws/lerobot/src/lerobot/datasets/io_utils.py:255(pil_to_chw_tensor)
+       22    0.000    0.000    0.022    0.001 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/torchvision/transforms/transforms.py:129(__call__)
+       22    0.000    0.000    0.022    0.001 /home/amax/.conda/envs/lerobot-v3/lib/python3.12/site-packages/torchvision/transforms/functional.py:127(to_tensor)
+
+
+
+DATA_PROFILE {"indices": [100, 4000, 10000, 17000, 17413, 20000, 30000, 34899], "baseline_sample_ms": [114.30152109824121, 91.5662960615009, 90.36089899018407, 93.79330393858254, 104.31417101062834, 89.4380179233849, 96.97031695395708, 101.83898196555674], "baseline_action_query_ms": [89.46459996514022, 83.69063003920019, 82.56988995708525, 86.14755887538195, 96.13197389990091, 81.6965070553124, 87.69693714566529, 93.83732406422496], "selected_columns_sample_ms": [12.673006858676672, 11.470903176814318, 11.731819016858935, 11.47343497723341, 11.883663944900036, 12.366757960990071, 14.132910873740911, 15.839486150071025], "baseline_mean_ms": 97.82293849275447, "selected_columns_mean_ms": 12.696497869910672, "exact_samples_equal": 8}

@@ -1,0 +1,48 @@
+{
+  "before": {
+    "control_work_mean_ms": 37.00531194715396,
+    "control_work_p95_ms": 48.88806501403451,
+    "preview_submission_mean_ms": 14.518085992692605,
+    "over_50ms_cycles": 5,
+    "cycle_count": 230,
+    "sampled_to_preview_mean_ms": 40.231713821412995,
+    "sampled_to_preview_p95_ms": 52.44528750190511,
+    "response_samples": [
+      31.89894021488726,
+      30.897745164111257,
+      32.041884027421474,
+      44.66958320699632,
+      33.48206984810531,
+      54.26654499024153,
+      45.53399095311761,
+      49.0629521664232
+    ],
+    "preview_submitted": null,
+    "preview_rendered": null,
+    "preview_presented": null,
+    "elapsed_with_startup_s": 17.182403847109526
+  },
+  "after": {
+    "control_work_mean_ms": 22.028718014126238,
+    "control_work_p95_ms": 26.95058271056041,
+    "preview_submission_mean_ms": 1.0075326269978415,
+    "over_50ms_cycles": 0,
+    "cycle_count": 230,
+    "sampled_to_preview_mean_ms": 48.904530820436776,
+    "sampled_to_preview_p95_ms": 58.9723129523918,
+    "response_samples": [
+      42.31627099215984,
+      31.57175611704588,
+      47.668687999248505,
+      52.168542984873056,
+      54.469404043629766,
+      48.59614511951804,
+      53.04848309606314,
+      61.39695621095598
+    ],
+    "preview_submitted": 240,
+    "preview_rendered": 240,
+    "preview_presented": 239,
+    "elapsed_with_startup_s": 16.57253725407645
+  }
+}

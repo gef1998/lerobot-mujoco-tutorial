@@ -1,0 +1,146 @@
+{
+  "after_rotation": {
+    "pattern": "rotation",
+    "gpu": "NVIDIA GeForce RTX 4090/PCIe/SSE2",
+    "sample_count": 0,
+    "latencies": {},
+    "components": {
+      "camera_agentview_ms": {
+        "mean_ms": 3.0368974739262327,
+        "p95_ms": 5.614927998976782
+      },
+      "camera_egocentric_ms": {
+        "mean_ms": 2.215281896166165,
+        "p95_ms": 3.9347853162325914
+      },
+      "control_ms": {
+        "mean_ms": 5.585795797576958,
+        "p95_ms": 9.025482198921962
+      },
+      "enqueue_ms": {
+        "mean_ms": 0.2903143092143265,
+        "p95_ms": 0.5829853238537908
+      },
+      "physics_ms": {
+        "mean_ms": 5.943806001662531,
+        "p95_ms": 10.218169441213831
+      },
+      "render_ms": {
+        "mean_ms": 11.674122765279291,
+        "p95_ms": 16.106966056395322
+      },
+      "resize_ms": {
+        "mean_ms": 6.476393952669406,
+        "p95_ms": 9.750142833217978
+      },
+      "teleop_ms": {
+        "mean_ms": 0.24409587600861082,
+        "p95_ms": 0.39655358996242285
+      }
+    },
+    "work_mean_ms": 35.46670807250352,
+    "work_p95_ms": 49.99933142680675,
+    "control_interval_mean_ms": 50.21829789914533,
+    "control_interval_p95_ms": 51.04782481212169,
+    "over_50ms_frames": 6,
+    "frame_count": 110,
+    "samples": []
+  },
+  "after_limit": {
+    "pattern": "limit",
+    "gpu": "NVIDIA GeForce RTX 4090/PCIe/SSE2",
+    "sample_count": 4,
+    "latencies": {
+      "consumed_at": {
+        "mean_ms": 0.40038200677372515,
+        "p95_ms": 0.5089209007564932,
+        "min_ms": 0.2598459832370281,
+        "max_ms": 0.5141010042279959
+      },
+      "command_at": {
+        "mean_ms": 19.205107499146834,
+        "p95_ms": 37.64460298116318,
+        "min_ms": 5.133069003932178,
+        "max_ms": 40.30460398644209
+      },
+      "physics_at": {
+        "mean_ms": 33.29997175023891,
+        "p95_ms": 55.12746579479425,
+        "min_ms": 16.98249706532806,
+        "max_ms": 59.452551999129355
+      },
+      "visible_at": {
+        "mean_ms": 55.55447124061175,
+        "p95_ms": 74.32499614078552,
+        "min_ms": 28.906345018185675,
+        "max_ms": 76.15571492351592
+      }
+    },
+    "components": {
+      "camera_agentview_ms": {
+        "mean_ms": 3.5441657274284144,
+        "p95_ms": 5.424903339007869
+      },
+      "camera_egocentric_ms": {
+        "mean_ms": 2.300079049415548,
+        "p95_ms": 3.2706252532079816
+      },
+      "control_ms": {
+        "mean_ms": 24.319012831388548,
+        "p95_ms": 38.976687705144286
+      },
+      "enqueue_ms": {
+        "mean_ms": 0.31118760287592356,
+        "p95_ms": 0.5835094198118894
+      },
+      "physics_ms": {
+        "mean_ms": 6.21851226949895,
+        "p95_ms": 10.756697581382468
+      },
+      "render_ms": {
+        "mean_ms": 12.05076743552292,
+        "p95_ms": 14.710293035022914
+      },
+      "resize_ms": {
+        "mean_ms": 4.873525682540441,
+        "p95_ms": 9.632179123582318
+      },
+      "teleop_ms": {
+        "mean_ms": 0.12462368679486892,
+        "p95_ms": 0.20683415932580826
+      }
+    },
+    "work_mean_ms": 53.74187428546561,
+    "work_p95_ms": 75.03383226576261,
+    "control_interval_mean_ms": 57.65477732174235,
+    "control_interval_p95_ms": 75.79999226145446,
+    "over_50ms_frames": 76,
+    "frame_count": 110,
+    "samples": [
+      {
+        "consumed_at": 0.5141010042279959,
+        "command_at": 8.811493054963648,
+        "physics_at": 26.146193966269493,
+        "visible_at": 63.95092303864658
+      },
+      {
+        "consumed_at": 0.3480140585452318,
+        "command_at": 5.133069003932178,
+        "physics_at": 16.98249706532806,
+        "visible_at": 28.906345018185675
+      },
+      {
+        "consumed_at": 0.4795669810846448,
+        "command_at": 40.30460398644209,
+        "physics_at": 59.452551999129355,
+        "visible_at": 76.15571492351592
+      },
+      {
+        "consumed_at": 0.2598459832370281,
+        "command_at": 22.57126395124942,
+        "physics_at": 30.61864397022873,
+        "visible_at": 53.20490198209882
+      }
+    ]
+  }
+}

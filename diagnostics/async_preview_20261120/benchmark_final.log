@@ -1,0 +1,233 @@
+
+-----------------------------------------------------------------------------
+name:[Tabletop] dt:[0.002] HZ:[500]
+ n_qpos:[22] n_qvel:[20] n_qacc:[20] n_ctrl:[7]
+ integrator:[IMPLICITFAST]
+
+n_body:[21]
+ [0/21] [world] mass:[0.00]kg
+ [1/21] [front_object_table] mass:[1.00]kg
+ [2/21] [camera2] mass:[0.00]kg
+ [3/21] [camera3] mass:[0.00]kg
+ [4/21] [piper_x_base] mass:[1.02]kg
+ [5/21] [link1] mass:[0.71]kg
+ [6/21] [link2] mass:[1.16]kg
+ [7/21] [link3] mass:[0.67]kg
+ [8/21] [link4] mass:[0.39]kg
+ [9/21] [link5] mass:[0.35]kg
+ [10/21] [link6] mass:[0.01]kg
+ [11/21] [flange_link] mass:[0.04]kg
+ [12/21] [gripper_base] mass:[0.45]kg
+ [13/21] [camera_center] mass:[0.00]kg
+ [14/21] [tcp_link] mass:[0.00]kg
+ [15/21] [gripper_link1] mass:[0.03]kg
+ [16/21] [gripper_link2] mass:[0.03]kg
+ [17/21] [body_obj_apple] mass:[0.15]kg
+ [18/21] [body_obj_plate_11] mass:[0.00]kg
+ [19/21] [object_plate_11] mass:[0.10]kg
+ [20/21] [camera] mass:[0.00]kg
+body_total_mass:[6.10]kg
+
+n_geom:[60]
+geom_names:['floor', 'front_object_table', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, 'apple_visual', 'apple_collision', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+
+n_mesh:[45]
+mesh_names:['base_link', 'link1', 'link2', 'link3', 'link4', 'link5', 'link6', 'flange', 'gripper_base', 'gripper_finger', 'gripper_finger2', 'piper_apple_mesh', 'plate_11_normalized_0_vis', 'plate_11_normalized_collision_22._coll', 'plate_11_normalized_collision_23._coll', 'plate_11_normalized_collision_21._coll', 'plate_11_normalized_collision_20._coll', 'plate_11_normalized_collision_24._coll', 'plate_11_normalized_collision_30._coll', 'plate_11_normalized_collision_18._coll', 'plate_11_normalized_collision_19._coll', 'plate_11_normalized_collision_31._coll', 'plate_11_normalized_collision_25._coll', 'plate_11_normalized_collision_27._coll', 'plate_11_normalized_collision_26._coll', 'plate_11_normalized_collision_9._coll', 'plate_11_normalized_collision_8._coll', 'plate_11_normalized_collision_6._coll', 'plate_11_normalized_collision_7._coll', 'plate_11_normalized_collision_5._coll', 'plate_11_normalized_collision_4._coll', 'plate_11_normalized_collision_0._coll', 'plate_11_normalized_collision_1._coll', 'plate_11_normalized_collision_3._coll', 'plate_11_normalized_collision_2._coll', 'plate_11_normalized_collision_17._coll', 'plate_11_normalized_collision_16._coll', 'plate_11_normalized_collision_28._coll', 'plate_11_normalized_collision_14._coll', 'plate_11_normalized_collision_15._coll', 'plate_11_normalized_collision_29._coll', 'plate_11_normalized_collision_11._coll', 'plate_11_normalized_collision_10._coll', 'plate_11_normalized_collision_12._coll', 'plate_11_normalized_collision_13._coll']
+
+n_joint:[10]
+ [0/10] [joint1] axis:[0. 0. 1.]
+ [1/10] [joint2] axis:[0. 0. 1.]
+ [2/10] [joint3] axis:[0. 0. 1.]
+ [3/10] [joint4] axis:[0. 0. 1.]
+ [4/10] [joint5] axis:[0. 0. 1.]
+ [5/10] [joint6] axis:[0. 0. 1.]
+ [6/10] [gripper_joint1] axis:[0. 0. 1.]
+ [7/10] [gripper_joint2] axis:[ 0.  0. -1.]
+ [8/10] [apple_freejoint] axis:[0. 0. 1.]
+ [9/10] [None] axis:[0. 0. 1.]
+
+n_dof:[20] (=number of rows of Jacobian)
+ [0/20] [None] attached joint:[joint1] body:[link1]
+ [1/20] [None] attached joint:[joint2] body:[link2]
+ [2/20] [None] attached joint:[joint3] body:[link3]
+ [3/20] [None] attached joint:[joint4] body:[link4]
+ [4/20] [None] attached joint:[joint5] body:[link5]
+ [5/20] [None] attached joint:[joint6] body:[link6]
+ [6/20] [None] attached joint:[gripper_joint1] body:[gripper_link1]
+ [7/20] [None] attached joint:[gripper_joint2] body:[gripper_link2]
+ [8/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [9/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [10/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [11/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [12/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [13/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [14/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [15/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [16/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [17/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [18/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [19/20] [None] attached joint:[None] body:[body_obj_plate_11]
+
+Free joint information. n_free_joint:[2]
+ [0/2] [apple_freejoint] body_name_attached:[body_obj_apple]
+ [1/2] [None] body_name_attached:[body_obj_plate_11]
+
+Revolute joint information. n_rev_joint:[6]
+ [0/6] [joint1] range:[-2.618]~[2.618]
+ [1/6] [joint2] range:[0.000]~[3.142]
+ [2/6] [joint3] range:[-2.967]~[0.000]
+ [3/6] [joint4] range:[-1.553]~[1.553]
+ [4/6] [joint5] range:[-1.553]~[1.553]
+ [5/6] [joint6] range:[-2.967]~[2.967]
+
+Prismatic joint information. n_pri_joint:[2]
+ [0/2] [gripper_joint1] range:[0.000]~[0.050]
+ [1/2] [gripper_joint2] range:[-0.050]~[0.000]
+
+Control information. n_ctrl:[7]
+ [0/7] [actuator_joint1] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [1/7] [actuator_joint2] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [2/7] [actuator_joint3] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [3/7] [actuator_joint4] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [4/7] [actuator_joint5] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [5/7] [actuator_joint6] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [6/7] [actuator_gripper] range:[0.000]~[0.050] gear:[1.00] type:[JOINT]
+
+Camera information. n_cam:[4]
+ [0/4] [topview] fov:[90.0]
+ [1/4] [sideview] fov:[90.0]
+ [2/4] [egocentric] fov:[90.0]
+ [3/4] [agentview] fov:[50.0]
+
+n_sensor:[0]
+sensor_names:[]
+n_site:[3]
+site_names:['bottom_site_plate_11', 'top_site_plate_11', 'horizontal_radius_site_plate_11']
+-----------------------------------------------------------------------------
+env:[Tabletop] reset
+env:[Tabletop] reset
+env:[Tabletop] initalize viewer
+env:[Tabletop] reset
+DONE INITIALIZATION
+Translation step: 0.002 m/tick (0.04 m/s along one axis)
+PiperX low-latency stop-hold | arm damping=[8.0, 8.0, 8.0] | IK tolerance=0.0001
+GPU renderer: NVIDIA GeForce RTX 4090/PCIe/SSE2
+Recording demonstration...
+ASYNC_BENCHMARK before {"control_work_mean_ms": 38.309684872586764, "control_work_p95_ms": 47.357585502322756, "preview_submission_mean_ms": 15.200090991414111, "over_50ms_cycles": 4, "cycle_count": 230, "sampled_to_preview_mean_ms": 41.90991376526654, "sampled_to_preview_p95_ms": 51.191806374117725, "response_samples": [30.159579124301672, 37.36145095899701, 44.01885299012065, 43.640027986839414, 40.06402217783034, 42.13820002041757, 55.0541658885777, 42.843010975047946], "preview_submitted": null, "preview_rendered": null, "preview_presented": null, "render_stage_means_ms": null, "display_stage_means_ms": null, "elapsed_with_startup_s": 17.08483819104731}
+
+-----------------------------------------------------------------------------
+name:[Tabletop] dt:[0.002] HZ:[500]
+ n_qpos:[22] n_qvel:[20] n_qacc:[20] n_ctrl:[7]
+ integrator:[IMPLICITFAST]
+
+n_body:[21]
+ [0/21] [world] mass:[0.00]kg
+ [1/21] [front_object_table] mass:[1.00]kg
+ [2/21] [camera2] mass:[0.00]kg
+ [3/21] [camera3] mass:[0.00]kg
+ [4/21] [piper_x_base] mass:[1.02]kg
+ [5/21] [link1] mass:[0.71]kg
+ [6/21] [link2] mass:[1.16]kg
+ [7/21] [link3] mass:[0.67]kg
+ [8/21] [link4] mass:[0.39]kg
+ [9/21] [link5] mass:[0.35]kg
+ [10/21] [link6] mass:[0.01]kg
+ [11/21] [flange_link] mass:[0.04]kg
+ [12/21] [gripper_base] mass:[0.45]kg
+ [13/21] [camera_center] mass:[0.00]kg
+ [14/21] [tcp_link] mass:[0.00]kg
+ [15/21] [gripper_link1] mass:[0.03]kg
+ [16/21] [gripper_link2] mass:[0.03]kg
+ [17/21] [body_obj_apple] mass:[0.15]kg
+ [18/21] [body_obj_plate_11] mass:[0.00]kg
+ [19/21] [object_plate_11] mass:[0.10]kg
+ [20/21] [camera] mass:[0.00]kg
+body_total_mass:[6.10]kg
+
+n_geom:[60]
+geom_names:['floor', 'front_object_table', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, 'apple_visual', 'apple_collision', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+
+n_mesh:[45]
+mesh_names:['base_link', 'link1', 'link2', 'link3', 'link4', 'link5', 'link6', 'flange', 'gripper_base', 'gripper_finger', 'gripper_finger2', 'piper_apple_mesh', 'plate_11_normalized_0_vis', 'plate_11_normalized_collision_22._coll', 'plate_11_normalized_collision_23._coll', 'plate_11_normalized_collision_21._coll', 'plate_11_normalized_collision_20._coll', 'plate_11_normalized_collision_24._coll', 'plate_11_normalized_collision_30._coll', 'plate_11_normalized_collision_18._coll', 'plate_11_normalized_collision_19._coll', 'plate_11_normalized_collision_31._coll', 'plate_11_normalized_collision_25._coll', 'plate_11_normalized_collision_27._coll', 'plate_11_normalized_collision_26._coll', 'plate_11_normalized_collision_9._coll', 'plate_11_normalized_collision_8._coll', 'plate_11_normalized_collision_6._coll', 'plate_11_normalized_collision_7._coll', 'plate_11_normalized_collision_5._coll', 'plate_11_normalized_collision_4._coll', 'plate_11_normalized_collision_0._coll', 'plate_11_normalized_collision_1._coll', 'plate_11_normalized_collision_3._coll', 'plate_11_normalized_collision_2._coll', 'plate_11_normalized_collision_17._coll', 'plate_11_normalized_collision_16._coll', 'plate_11_normalized_collision_28._coll', 'plate_11_normalized_collision_14._coll', 'plate_11_normalized_collision_15._coll', 'plate_11_normalized_collision_29._coll', 'plate_11_normalized_collision_11._coll', 'plate_11_normalized_collision_10._coll', 'plate_11_normalized_collision_12._coll', 'plate_11_normalized_collision_13._coll']
+
+n_joint:[10]
+ [0/10] [joint1] axis:[0. 0. 1.]
+ [1/10] [joint2] axis:[0. 0. 1.]
+ [2/10] [joint3] axis:[0. 0. 1.]
+ [3/10] [joint4] axis:[0. 0. 1.]
+ [4/10] [joint5] axis:[0. 0. 1.]
+ [5/10] [joint6] axis:[0. 0. 1.]
+ [6/10] [gripper_joint1] axis:[0. 0. 1.]
+ [7/10] [gripper_joint2] axis:[ 0.  0. -1.]
+ [8/10] [apple_freejoint] axis:[0. 0. 1.]
+ [9/10] [None] axis:[0. 0. 1.]
+
+n_dof:[20] (=number of rows of Jacobian)
+ [0/20] [None] attached joint:[joint1] body:[link1]
+ [1/20] [None] attached joint:[joint2] body:[link2]
+ [2/20] [None] attached joint:[joint3] body:[link3]
+ [3/20] [None] attached joint:[joint4] body:[link4]
+ [4/20] [None] attached joint:[joint5] body:[link5]
+ [5/20] [None] attached joint:[joint6] body:[link6]
+ [6/20] [None] attached joint:[gripper_joint1] body:[gripper_link1]
+ [7/20] [None] attached joint:[gripper_joint2] body:[gripper_link2]
+ [8/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [9/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [10/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [11/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [12/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [13/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [14/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [15/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [16/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [17/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [18/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [19/20] [None] attached joint:[None] body:[body_obj_plate_11]
+
+Free joint information. n_free_joint:[2]
+ [0/2] [apple_freejoint] body_name_attached:[body_obj_apple]
+ [1/2] [None] body_name_attached:[body_obj_plate_11]
+
+Revolute joint information. n_rev_joint:[6]
+ [0/6] [joint1] range:[-2.618]~[2.618]
+ [1/6] [joint2] range:[0.000]~[3.142]
+ [2/6] [joint3] range:[-2.967]~[0.000]
+ [3/6] [joint4] range:[-1.553]~[1.553]
+ [4/6] [joint5] range:[-1.553]~[1.553]
+ [5/6] [joint6] range:[-2.967]~[2.967]
+
+Prismatic joint information. n_pri_joint:[2]
+ [0/2] [gripper_joint1] range:[0.000]~[0.050]
+ [1/2] [gripper_joint2] range:[-0.050]~[0.000]
+
+Control information. n_ctrl:[7]
+ [0/7] [actuator_joint1] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [1/7] [actuator_joint2] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [2/7] [actuator_joint3] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [3/7] [actuator_joint4] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [4/7] [actuator_joint5] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [5/7] [actuator_joint6] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [6/7] [actuator_gripper] range:[0.000]~[0.050] gear:[1.00] type:[JOINT]
+
+Camera information. n_cam:[4]
+ [0/4] [topview] fov:[90.0]
+ [1/4] [sideview] fov:[90.0]
+ [2/4] [egocentric] fov:[90.0]
+ [3/4] [agentview] fov:[50.0]
+
+n_sensor:[0]
+sensor_names:[]
+n_site:[3]
+site_names:['bottom_site_plate_11', 'top_site_plate_11', 'horizontal_radius_site_plate_11']
+-----------------------------------------------------------------------------
+env:[Tabletop] reset
+env:[Tabletop] reset
+env:[Tabletop] initalize viewer
+env:[Tabletop] reset
+DONE INITIALIZATION
+Translation step: 0.002 m/tick (0.04 m/s along one axis)
+PiperX low-latency stop-hold | arm damping=[8.0, 8.0, 8.0] | IK tolerance=0.0001
+GPU renderer: NVIDIA GeForce RTX 4090/PCIe/SSE2
+Async preview enabled | latest preview frame | ordered dataset images
+Recording demonstration...
+ASYNC_BENCHMARK after {"control_work_mean_ms": 24.703878199722134, "control_work_p95_ms": 31.316131784114987, "preview_submission_mean_ms": 0.6937211035224407, "over_50ms_cycles": 0, "cycle_count": 230, "sampled_to_preview_mean_ms": 42.18303709058091, "sampled_to_preview_p95_ms": 46.28900664392859, "response_samples": [34.850488882511854, 36.865318892523646, 42.14885295368731, 43.76263194717467, 44.43689016625285, 43.19910588674247, 46.72884615138173, 45.47216184437275], "preview_submitted": 240, "preview_rendered": 240, "preview_presented": 240, "render_stage_means_ms": [0.8963907360642528, 10.462664354903003, 3.6139979735404872, 4.620213226492827], "display_stage_means_ms": [0.9518829166666671, 5.459010416666662], "elapsed_with_startup_s": 16.5959641688969}

@@ -1,0 +1,130 @@
+
+-----------------------------------------------------------------------------
+name:[Tabletop] dt:[0.002] HZ:[500]
+ n_qpos:[22] n_qvel:[20] n_qacc:[20] n_ctrl:[7]
+ integrator:[IMPLICITFAST]
+
+n_body:[21]
+ [0/21] [world] mass:[0.00]kg
+ [1/21] [front_object_table] mass:[1.00]kg
+ [2/21] [camera2] mass:[0.00]kg
+ [3/21] [camera3] mass:[0.00]kg
+ [4/21] [piper_x_base] mass:[1.02]kg
+ [5/21] [link1] mass:[0.71]kg
+ [6/21] [link2] mass:[1.16]kg
+ [7/21] [link3] mass:[0.67]kg
+ [8/21] [link4] mass:[0.39]kg
+ [9/21] [link5] mass:[0.35]kg
+ [10/21] [link6] mass:[0.01]kg
+ [11/21] [flange_link] mass:[0.04]kg
+ [12/21] [gripper_base] mass:[0.45]kg
+ [13/21] [camera_center] mass:[0.00]kg
+ [14/21] [tcp_link] mass:[0.00]kg
+ [15/21] [gripper_link1] mass:[0.03]kg
+ [16/21] [gripper_link2] mass:[0.03]kg
+ [17/21] [body_obj_apple] mass:[0.15]kg
+ [18/21] [body_obj_plate_11] mass:[0.00]kg
+ [19/21] [object_plate_11] mass:[0.10]kg
+ [20/21] [camera] mass:[0.00]kg
+body_total_mass:[6.10]kg
+
+n_geom:[60]
+geom_names:['floor', 'front_object_table', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, 'apple_visual', 'apple_collision', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+
+n_mesh:[45]
+mesh_names:['base_link', 'link1', 'link2', 'link3', 'link4', 'link5', 'link6', 'flange', 'gripper_base', 'gripper_finger', 'gripper_finger2', 'piper_apple_mesh', 'plate_11_normalized_0_vis', 'plate_11_normalized_collision_22._coll', 'plate_11_normalized_collision_23._coll', 'plate_11_normalized_collision_21._coll', 'plate_11_normalized_collision_20._coll', 'plate_11_normalized_collision_24._coll', 'plate_11_normalized_collision_30._coll', 'plate_11_normalized_collision_18._coll', 'plate_11_normalized_collision_19._coll', 'plate_11_normalized_collision_31._coll', 'plate_11_normalized_collision_25._coll', 'plate_11_normalized_collision_27._coll', 'plate_11_normalized_collision_26._coll', 'plate_11_normalized_collision_9._coll', 'plate_11_normalized_collision_8._coll', 'plate_11_normalized_collision_6._coll', 'plate_11_normalized_collision_7._coll', 'plate_11_normalized_collision_5._coll', 'plate_11_normalized_collision_4._coll', 'plate_11_normalized_collision_0._coll', 'plate_11_normalized_collision_1._coll', 'plate_11_normalized_collision_3._coll', 'plate_11_normalized_collision_2._coll', 'plate_11_normalized_collision_17._coll', 'plate_11_normalized_collision_16._coll', 'plate_11_normalized_collision_28._coll', 'plate_11_normalized_collision_14._coll', 'plate_11_normalized_collision_15._coll', 'plate_11_normalized_collision_29._coll', 'plate_11_normalized_collision_11._coll', 'plate_11_normalized_collision_10._coll', 'plate_11_normalized_collision_12._coll', 'plate_11_normalized_collision_13._coll']
+
+n_joint:[10]
+ [0/10] [joint1] axis:[0. 0. 1.]
+ [1/10] [joint2] axis:[0. 0. 1.]
+ [2/10] [joint3] axis:[0. 0. 1.]
+ [3/10] [joint4] axis:[0. 0. 1.]
+ [4/10] [joint5] axis:[0. 0. 1.]
+ [5/10] [joint6] axis:[0. 0. 1.]
+ [6/10] [gripper_joint1] axis:[0. 0. 1.]
+ [7/10] [gripper_joint2] axis:[ 0.  0. -1.]
+ [8/10] [apple_freejoint] axis:[0. 0. 1.]
+ [9/10] [None] axis:[0. 0. 1.]
+
+n_dof:[20] (=number of rows of Jacobian)
+ [0/20] [None] attached joint:[joint1] body:[link1]
+ [1/20] [None] attached joint:[joint2] body:[link2]
+ [2/20] [None] attached joint:[joint3] body:[link3]
+ [3/20] [None] attached joint:[joint4] body:[link4]
+ [4/20] [None] attached joint:[joint5] body:[link5]
+ [5/20] [None] attached joint:[joint6] body:[link6]
+ [6/20] [None] attached joint:[gripper_joint1] body:[gripper_link1]
+ [7/20] [None] attached joint:[gripper_joint2] body:[gripper_link2]
+ [8/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [9/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [10/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [11/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [12/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [13/20] [None] attached joint:[apple_freejoint] body:[body_obj_apple]
+ [14/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [15/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [16/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [17/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [18/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [19/20] [None] attached joint:[None] body:[body_obj_plate_11]
+
+Free joint information. n_free_joint:[2]
+ [0/2] [apple_freejoint] body_name_attached:[body_obj_apple]
+ [1/2] [None] body_name_attached:[body_obj_plate_11]
+
+Revolute joint information. n_rev_joint:[6]
+ [0/6] [joint1] range:[-2.618]~[2.618]
+ [1/6] [joint2] range:[0.000]~[3.142]
+ [2/6] [joint3] range:[-2.967]~[0.000]
+ [3/6] [joint4] range:[-1.553]~[1.553]
+ [4/6] [joint5] range:[-1.553]~[1.553]
+ [5/6] [joint6] range:[-2.967]~[2.967]
+
+Prismatic joint information. n_pri_joint:[2]
+ [0/2] [gripper_joint1] range:[0.000]~[0.050]
+ [1/2] [gripper_joint2] range:[-0.050]~[0.000]
+
+Control information. n_ctrl:[7]
+ [0/7] [actuator_joint1] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [1/7] [actuator_joint2] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [2/7] [actuator_joint3] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [3/7] [actuator_joint4] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [4/7] [actuator_joint5] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [5/7] [actuator_joint6] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [6/7] [actuator_gripper] range:[0.000]~[0.050] gear:[1.00] type:[JOINT]
+
+Camera information. n_cam:[4]
+ [0/4] [topview] fov:[90.0]
+ [1/4] [sideview] fov:[90.0]
+ [2/4] [egocentric] fov:[90.0]
+ [3/4] [agentview] fov:[50.0]
+
+n_sensor:[0]
+sensor_names:[]
+n_site:[3]
+site_names:['bottom_site_plate_11', 'top_site_plate_11', 'horizontal_radius_site_plate_11']
+-----------------------------------------------------------------------------
+env:[Tabletop] reset
+env:[Tabletop] reset
+env:[Tabletop] initalize viewer
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+env:[Tabletop] reset
+DONE INITIALIZATION
+FRICTION_LATENCY_RESULTS [{"frictionloss_Nm": 0.3, "axis": "X", "target_mm": 2, "ik_error_mm": 0.06470847173380095, "threshold_mm_to_sim_ms": {"0.2": 34.0, "0.5": 72.0, "1.0": 420.0, "1.8": null}, "first_50ms_sim_movement_mm": 0.34616594396347233, "steady_movement_mm": 1.012589937401831, "joint_error_rad": [-1.0423274326110345e-08, 0.003730016101305633, -0.0037496401453145367, 0.0005393830611295503, 1.195406436159828e-10, -5.463356593009213e-12], "joint_actuator_torque_Nm": [-9.317614113653303e-07, 0.29848947871624887, -0.2999664024264064, 0.02157533622117569, 1.2288162511870802e-09, -5.3711892041470934e-11]}, {"frictionloss_Nm": 0.3, "axis": "Y", "target_mm": 2, "ik_error_mm": 0.043911635769601894, "threshold_mm_to_sim_ms": {"0.2": 50.0, "0.5": 106.0, "1.0": null, "1.8": null}, "first_50ms_sim_movement_mm": 0.20710279558775097, "steady_movement_mm": 0.8307155257254437, "joint_error_rad": [0.0037489332545436807, -1.3226734441040833e-07, -2.6140662079399135e-08, 4.163643430032948e-09, -7.140364129447142e-06, 0.006511489725276749], "joint_actuator_torque_Nm": [0.29990866837835295, -1.1142219378257323e-05, -2.2221086197760087e-06, 1.7314592071215884e-07, -7.141025878054324e-05, 0.06511489725274353]}, {"frictionloss_Nm": 0.3, "axis": "Z", "target_mm": 2, "ik_error_mm": 0.0635373574333385, "threshold_mm_to_sim_ms": {"0.2": 46.0, "0.5": 94.0, "1.0": null, "1.8": null}, "first_50ms_sim_movement_mm": 0.2326945765116495, "steady_movement_mm": 0.9073499281564423, "joint_error_rad": [-5.8108489848178665e-08, -5.264292527984438e-05, -0.0037499999997194777, 0.007033252133792134, -2.124770000092834e-10, -1.8719652590105047e-11], "joint_actuator_torque_Nm": [-4.8713110903265215e-06, -0.0041943598860427755, -0.29999999997735927, 0.2813300854472658, -2.1862086724250836e-09, -1.871966824121011e-10]}, {"frictionloss_Nm": 0.05, "axis": "X", "target_mm": 2, "ik_error_mm": 0.06470847173380095, "threshold_mm_to_sim_ms": {"0.2": 26.0, "0.5": 46.0, "1.0": 88.0, "1.8": 538.0}, "first_50ms_sim_movement_mm": 0.5615291700795666, "steady_movement_mm": 1.8043282493341861, "joint_error_rad": [-1.8313474231518687e-08, 0.0005394480226434961, -0.0006249998459813, 0.00013062558462428875, 3.323406434794433e-11, 4.512500752456551e-12], "joint_actuator_torque_Nm": [-1.5780171931241729e-06, 0.043212829443163514, -0.04999998768202829, 0.0052250237377222675, 3.57105966050539e-10, 4.5136967541633186e-11]}, {"frictionloss_Nm": 0.05, "axis": "Y", "target_mm": 2, "ik_error_mm": 0.043911635769601894, "threshold_mm_to_sim_ms": {"0.2": 32.0, "0.5": 56.0, "1.0": 98.0, "1.8": null}, "first_50ms_sim_movement_mm": 0.441098282903379, "steady_movement_mm": 1.7685913776748141, "joint_error_rad": [0.0006226441136875415, -3.5875271420238164e-08, 7.1703871729056345e-09, 6.861810453173689e-09, -7.131487128134488e-06, 0.005000004087292309], "joint_actuator_torque_Nm": [0.049800689995819325, -3.011116319839857e-06, 4.11105204989326e-07, 2.8416387465313164e-07, -7.130709251241795e-05, 0.05000000131450104]}, {"frictionloss_Nm": 0.05, "axis": "Z", "target_mm": 2, "ik_error_mm": 0.0635373574333385, "threshold_mm_to_sim_ms": {"0.2": 34.0, "0.5": 62.0, "1.0": 112.0, "1.8": null}, "first_50ms_sim_movement_mm": 0.3852295943912454, "steady_movement_mm": 1.7081349294283399, "joint_error_rad": [-4.949296422009437e-08, -0.00022938448420295465, -0.0006250000570677816, 0.0012500005040843032, -7.457318205221303e-10, 1.991342459700072e-11], "joint_actuator_torque_Nm": [-4.179055608547409e-06, -0.01833280026964701, -0.05000000069573218, 0.04999999931343524, -7.506611005084119e-09, 1.9910751446295755e-10]}, {"frictionloss_Nm": 0.0, "axis": "X", "target_mm": 2, "ik_error_mm": 0.06470847173380095, "threshold_mm_to_sim_ms": {"0.2": 28.0, "0.5": 46.0, "1.0": 82.0, "1.8": 228.0}, "first_50ms_sim_movement_mm": 0.5651273128127188, "steady_movement_mm": 1.9463372015819935, "joint_error_rad": [-5.862479596568158e-13, 6.750489056628339e-10, 3.3259039966537784e-10, 1.7892620718384933e-10, 5.141533240027542e-13, 4.837665411280259e-13], "joint_actuator_torque_Nm": [-2.5213386010808348e-11, 2.8877806812488416e-08, 1.4779544699194958e-08, 1.6918022538447985e-11, 2.1375588120657129e-13, 4.413569834495198e-15]}, {"frictionloss_Nm": 0.0, "axis": "Y", "target_mm": 2, "ik_error_mm": 0.043911635769601894, "threshold_mm_to_sim_ms": {"0.2": 34.0, "0.5": 56.0, "1.0": 92.0, "1.8": 206.0}, "first_50ms_sim_movement_mm": 0.4283168030294459, "steady_movement_mm": 1.9565546441082078, "joint_error_rad": [4.154895524854929e-11, -5.477840403500522e-13, -3.439470930288735e-13, 1.3522516439934407e-13, 1.8086637684743554e-09, 1.717943035484809e-08], "joint_actuator_torque_Nm": [1.164240814865991e-09, -1.2227019396959804e-10, -6.505729288619477e-11, -1.7621459846850485e-12, 2.614662618089913e-10, 4.890856983297276e-09]}, {"frictionloss_Nm": 0.0, "axis": "Z", "target_mm": 2, "ik_error_mm": 0.0635373574333385, "threshold_mm_to_sim_ms": {"0.2": 32.0, "0.5": 60.0, "1.0": 106.0, "1.8": 212.0}, "first_50ms_sim_movement_mm": 0.40104965052223385, "steady_movement_mm": 1.9479347753601495, "joint_error_rad": [6.467959973716408e-13, -7.713667482533992e-10, -4.6368286987785723e-10, 6.008855635286636e-10, -1.370951504192119e-12, 9.962006024351324e-14], "joint_actuator_torque_Nm": [2.8207712041551993e-11, -3.310755403163057e-08, -1.8064639561998774e-08, -1.1747189887501008e-09, -5.089620991662732e-13, 1.9071905061582153e-13]}]

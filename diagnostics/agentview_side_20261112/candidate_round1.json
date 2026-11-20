@@ -1,0 +1,289 @@
+[
+  {
+    "name": "current_front",
+    "position": [
+      0.8,
+      0.0,
+      1.2
+    ],
+    "target": [
+      0.31,
+      0.0,
+      0.86
+    ],
+    "fovy": 60,
+    "metrics": [
+      {
+        "seed": 0,
+        "mug_px": 4810,
+        "plate_px": 10903,
+        "mug_visible_fraction": 0.998546813369317,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 42,
+        "mug_px": 5090,
+        "plate_px": 13385,
+        "mug_visible_fraction": 0.9974524789339604,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 7,
+        "mug_px": 4953,
+        "plate_px": 12373,
+        "mug_visible_fraction": 0.998186215235792,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 3,
+        "mug_px": 3818,
+        "plate_px": 12927,
+        "mug_visible_fraction": 0.9976482884766136,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 11,
+        "mug_px": 3863,
+        "plate_px": 20470,
+        "mug_visible_fraction": 0.9987073422957601,
+        "plate_visible_fraction": 1.0
+      }
+    ]
+  },
+  {
+    "name": "rear_center",
+    "position": [
+      -0.35,
+      0.0,
+      1.55
+    ],
+    "target": [
+      0.31,
+      0.0,
+      0.86
+    ],
+    "fovy": 55,
+    "metrics": [
+      {
+        "seed": 0,
+        "mug_px": 671,
+        "plate_px": 7880,
+        "mug_visible_fraction": 0.33991894630192504,
+        "plate_visible_fraction": 0.8426005132591959
+      },
+      {
+        "seed": 42,
+        "mug_px": 0,
+        "plate_px": 8031,
+        "mug_visible_fraction": 0.0,
+        "plate_visible_fraction": 0.9658448586891161
+      },
+      {
+        "seed": 7,
+        "mug_px": 2011,
+        "plate_px": 5165,
+        "mug_visible_fraction": 0.9970252850768468,
+        "plate_visible_fraction": 0.5944981583793738
+      },
+      {
+        "seed": 3,
+        "mug_px": 1763,
+        "plate_px": 5568,
+        "mug_visible_fraction": 0.7930724246513721,
+        "plate_visible_fraction": 0.6573013811828592
+      },
+      {
+        "seed": 11,
+        "mug_px": 17,
+        "plate_px": 5823,
+        "mug_visible_fraction": 0.0077661032434901784,
+        "plate_visible_fraction": 0.8607538802660754
+      }
+    ],
+    "xyaxes": [
+      0.0,
+      -1.0,
+      0.0,
+      0.7226418571476992,
+      0.0,
+      0.6912226459673644
+    ]
+  },
+  {
+    "name": "rear_right_50",
+    "position": [
+      -0.25,
+      -0.55,
+      1.5
+    ],
+    "target": [
+      0.31,
+      0.0,
+      0.86
+    ],
+    "fovy": 50,
+    "metrics": [
+      {
+        "seed": 0,
+        "mug_px": 2411,
+        "plate_px": 7339,
+        "mug_visible_fraction": 0.9979304635761589,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 42,
+        "mug_px": 1957,
+        "plate_px": 6133,
+        "mug_visible_fraction": 0.8919781221513218,
+        "plate_visible_fraction": 0.9952937358000649
+      },
+      {
+        "seed": 7,
+        "mug_px": 1749,
+        "plate_px": 9641,
+        "mug_visible_fraction": 0.9448946515397083,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 3,
+        "mug_px": 2672,
+        "plate_px": 6721,
+        "mug_visible_fraction": 0.9985052316890882,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 11,
+        "mug_px": 2350,
+        "plate_px": 3954,
+        "mug_visible_fraction": 0.9957627118644068,
+        "plate_visible_fraction": 0.8039853599023994
+      }
+    ],
+    "xyaxes": [
+      0.700708014884254,
+      -0.7134481606094224,
+      0.0,
+      0.4508501503449979,
+      0.44279925480312293,
+      0.775024491148307
+    ]
+  },
+  {
+    "name": "rear_right_high",
+    "position": [
+      -0.25,
+      -0.55,
+      1.65
+    ],
+    "target": [
+      0.31,
+      0.0,
+      0.86
+    ],
+    "fovy": 50,
+    "metrics": [
+      {
+        "seed": 0,
+        "mug_px": 1939,
+        "plate_px": 6784,
+        "mug_visible_fraction": 0.9964028776978417,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 42,
+        "mug_px": 1472,
+        "plate_px": 5698,
+        "mug_visible_fraction": 0.8186874304783093,
+        "plate_visible_fraction": 0.972520908004779
+      },
+      {
+        "seed": 7,
+        "mug_px": 1383,
+        "plate_px": 8491,
+        "mug_visible_fraction": 0.8797709923664122,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 3,
+        "mug_px": 2101,
+        "plate_px": 6321,
+        "mug_visible_fraction": 0.9971523493118177,
+        "plate_visible_fraction": 0.9899765074393109
+      },
+      {
+        "seed": 11,
+        "mug_px": 1895,
+        "plate_px": 3332,
+        "mug_visible_fraction": 0.9942287513116475,
+        "plate_visible_fraction": 0.6656012784658409
+      }
+    ],
+    "xyaxes": [
+      0.700708014884254,
+      -0.7134481606094224,
+      0.0,
+      0.5061085222907051,
+      0.4970708701069425,
+      0.7048224696729284
+    ]
+  },
+  {
+    "name": "rear_right_near",
+    "position": [
+      -0.15,
+      -0.45,
+      1.45
+    ],
+    "target": [
+      0.31,
+      0.0,
+      0.86
+    ],
+    "fovy": 55,
+    "metrics": [
+      {
+        "seed": 0,
+        "mug_px": 2599,
+        "plate_px": 8296,
+        "mug_visible_fraction": 0.9976967370441459,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 42,
+        "mug_px": 2019,
+        "plate_px": 6765,
+        "mug_visible_fraction": 0.8602471239880699,
+        "plate_visible_fraction": 0.9864391951006124
+      },
+      {
+        "seed": 7,
+        "mug_px": 1781,
+        "plate_px": 11205,
+        "mug_visible_fraction": 0.9114636642784033,
+        "plate_visible_fraction": 1.0
+      },
+      {
+        "seed": 3,
+        "mug_px": 2902,
+        "plate_px": 7673,
+        "mug_visible_fraction": 0.9975936748023376,
+        "plate_visible_fraction": 0.9979191052152425
+      },
+      {
+        "seed": 11,
+        "mug_px": 2522,
+        "plate_px": 4145,
+        "mug_visible_fraction": 0.997626582278481,
+        "plate_visible_fraction": 0.7481949458483754
+      }
+    ],
+    "xyaxes": [
+      0.6992941554637311,
+      -0.7148340255851473,
+      0.0,
+      0.48308411367563714,
+      0.47258228511747113,
+      0.73708596710789
+    ]
+  }
+]

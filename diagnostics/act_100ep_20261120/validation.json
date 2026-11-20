@@ -1,0 +1,63 @@
+{
+  "merge": {
+    "robot": "piper_x",
+    "output": "/home/amax/lerobot-mujoco-tutorial/demo_data_piper_x_100ep",
+    "total_episodes": 100,
+    "total_frames": 34908,
+    "fps": 20,
+    "sources": [
+      {
+        "root": "/home/amax/lerobot-mujoco-tutorial/demo_data_piper_x_run01",
+        "episodes": 50,
+        "frames": 17413,
+        "merged_episode_start": 0,
+        "merged_frame_start": 0
+      },
+      {
+        "root": "/home/amax/lerobot-mujoco-tutorial/demo_data_piper_x_run02",
+        "episodes": 50,
+        "frames": 17495,
+        "merged_episode_start": 50,
+        "merged_frame_start": 17413
+      }
+    ],
+    "exact_frame_comparisons": 6,
+    "source_metadata_unchanged": true,
+    "episode_boundaries_valid": true
+  },
+  "training_check": {
+    "steps": 3,
+    "losses": [
+      91.63810729980469,
+      74.8865966796875,
+      65.0861587524414
+    ],
+    "robot": "piper_x",
+    "seed": 42,
+    "total_episodes": 100,
+    "total_frames": 34908,
+    "dataset_version": "v3.0",
+    "dataset_root": "/home/amax/lerobot-mujoco-tutorial/demo_data_piper_x_100ep",
+    "checkpoint": "/home/amax/lerobot-mujoco-tutorial/ckpt/act_100ep_pipeline_check_20261120",
+    "reloaded_action_shape": [
+      16,
+      7
+    ]
+  },
+  "rollout_check": {
+    "steps_executed": 5,
+    "success": false,
+    "purpose": "Runtime check only; three optimizer steps do not train a task policy"
+  },
+  "formal_training_started": false,
+  "suggested_first_run": {
+    "gpu": 2,
+    "steps": 20000,
+    "batch_size": 16,
+    "chunk_size": 10,
+    "num_workers": 4,
+    "device": "cuda",
+    "seed": 42,
+    "output": "ckpt/act_piper_x_100ep_run01"
+  }
+}

@@ -87,8 +87,15 @@ class EGLViewer:
         title: str = 'MuJoCo',
         maxgeom: int = 50000,
         fontscale: int = mujoco.mjtFontScale.mjFONTSCALE_150.value,
+        headless=None,
+        prewarm_cameras=True,
         **_unused,
     ):
+        self.headless = (os.environ.get('MUJOCO_HEADLESS') == '1') if headless is None else bool(headless)
+        self._async_preview = None
+        self._async_titles = {}
+        if not self.headless and not os.environ.get('DISPLAY'):
+            raise RuntimeError('No desktop DISPLAY. Use --headless for playback/rollout, or collect from a desktop terminal.')
         self.model = model
         self.data = data
         self._width = int(width)
@@ -118,7 +125,8 @@ class EGLViewer:
         self._fixed_cams = {}
         # Creating a Renderer costs ~1 s (new EGL context).  Do it now, at
         # startup, instead of freezing the first teleop frame.
-        self._camera_renderer(640, 480)
+        if prewarm_cameras:
+            self._camera_renderer(640, 480)
         # That just made the camera context current.  MuJoCoParserClass calls
         # mjr_changeFont() on self.ctx right after construction, and doing that
         # while a different context is current leaves the font state corrupt
@@ -127,6 +135,12 @@ class EGLViewer:
         if gl_context is not None:
             gl_context.make_current()
 
+        try:
+            from OpenGL.GL import glGetString, GL_RENDERER
+            value = glGetString(GL_RENDERER)
+            self.gpu_renderer = value.decode() if value else 'EGL'
+        except Exception:
+            self.gpu_renderer = 'EGL'
         self._markers = []
         self._overlays = []
         self._rgb_overlays = {}
@@ -142,6 +156,7 @@ class EGLViewer:
         self._key_pressed = None
         self._is_key_pressed = False
         self._down = set()
+        self._manual_input_poll = False
         self._paused = False
         self._last_mouse_x = 0
         self._last_mouse_y = 0
@@ -149,10 +164,19 @@ class EGLViewer:
         self._right_double_click_pressed = False
         self._xdisplay = None
         self._keycodes = {}
-        self._init_keyboard()
-
-        cv2.namedWindow(self._title, cv2.WINDOW_AUTOSIZE)
-        cv2.waitKey(1)
+        if not self.headless:
+            self._init_keyboard()
+            # Some OpenCV wheels point Qt at a bundled qt/fonts directory that
+            # does not exist. Use installed fonts before QApplication is created.
+            font_dir = os.environ.get('QT_QPA_FONTDIR', '')
+            if not os.path.isdir(font_dir):
+                for candidate in ('/usr/share/fonts/truetype/dejavu',
+                                  '/usr/share/fonts/TTF'):
+                    if os.path.isdir(candidate):
+                        os.environ['QT_QPA_FONTDIR'] = candidate
+                        break
+            cv2.namedWindow(self._title, cv2.WINDOW_AUTOSIZE)
+            cv2.waitKey(1)
 
     # ------------------------------------------------------------------ keys
     def _init_keyboard(self):
@@ -169,13 +193,26 @@ class EGLViewer:
                 self._keycodes[key] = keycode
 
     def _window_visible(self):
+        if self._async_preview is not None:
+            return self._async_preview.is_alive
+        if self.headless:
+            return True
         try:
             return cv2.getWindowProperty(self._title, cv2.WND_PROP_VISIBLE) >= 1
         except cv2.error:
             return False
 
+    def poll_input(self):
+        """Sample input at the beginning of an explicitly managed control cycle.
+
+        Stop render() from polling again: a second poll could consume a key-down
+        edge before the next teleop call observes it (notably SPACE and Z).
+        """
+        self._manual_input_poll = True
+        self._poll_events()
+
     def _poll_events(self):
-        if self._frames_shown > 2 and not self._window_visible():
+        if (getattr(self, '_async_preview', None) is not None or self._frames_shown > 2) and not self._window_visible():
             self.is_alive = False
 
         if self._xdisplay is None:
@@ -269,23 +306,63 @@ class EGLViewer:
         for marker in self._markers:
             self._add_marker_to_scene(marker)
 
-    def render(self):
-        if not self.is_alive:
+    def enable_async_preview(self):
+        if self.headless or self._async_preview is not None:
             return
-        # Closing the window is handled by Qt, but imshow() would silently
-        # recreate a destroyed window, so check before drawing anything.
-        if self._frames_shown > 2 and not self._window_visible():
-            self.is_alive = False
-            return
+        from .async_preview import AsyncPreview
+        pipeline = AsyncPreview(self)
+        # The child process now owns the visible Qt window.
+        try:
+            cv2.destroyWindow(self._title)
+            cv2.waitKey(1)
+        except cv2.error:
+            pass
+        self._async_preview = pipeline
+
+    def begin_async_frame(self):
+        if self._async_preview is not None:
+            self._async_preview.begin_frame()
+
+    def render_scene_rgb(self):
+        """Render the scene on its EGL owner thread, before thumbnail composition."""
         self._main.update_scene(self.data, self.cam, scene_option=self.vopt)
         self._add_markers_to_scene(self._main.scene)
         self._markers = []
-        img = self._main.render()
-        self._compose(img)
+        return self._main.render()
+
+    def render_rgb(self):
+        image = self.render_scene_rgb()
+        self._compose(image)
+        return image
+
+    def render(self):
+        if not self.is_alive:
+            return
+        if self.headless:
+            self._markers.clear()
+            self._overlays.clear()
+            return
+        # Closing the window is handled by Qt, but imshow() would silently
+        # recreate a destroyed window, so check before drawing anything.
+        if (getattr(self, '_async_preview', None) is not None or self._frames_shown > 2) and not self._window_visible():
+            self.is_alive = False
+            return
+        if self._async_preview is not None:
+            self._async_preview.submit(self._async_titles)
+            self._markers.clear()
+            self._overlays.clear()
+            self._rgb_overlays.clear()
+            self._async_titles.clear()
+            self._frames_shown += 1
+            if not self._manual_input_poll:
+                self._poll_events()
+            return
+        img = self.render_rgb()
         cv2.imshow(self._title, cv2.cvtColor(img, cv2.COLOR_RGB2BGR))
         cv2.waitKey(1)
         self._frames_shown += 1
-        self._poll_events()
+        if not self._manual_input_poll:
+            self._poll_events()
 
     def _compose(self, img):
         # Camera thumbnails.  Each is scaled to a third of the window width and
@@ -348,11 +425,14 @@ class EGLViewer:
             return
         self._closed = True
         self.is_alive = False
-        try:
-            cv2.destroyWindow(self._title)
-            cv2.waitKey(1)
-        except cv2.error:
-            pass
+        if self._async_preview is not None:
+            self._async_preview.close()
+        if not self.headless and self._async_preview is None:
+            try:
+                cv2.destroyWindow(self._title)
+                cv2.waitKey(1)
+            except cv2.error:
+                pass
         for renderer in list(self._cam_renderers.values()):
             renderer.close()
         self._cam_renderers.clear()

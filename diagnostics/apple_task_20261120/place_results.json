@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 0,
+    "lift_m": 0.12027202216094235,
+    "stable_success_frames": 10,
+    "passed": true
+  },
+  {
+    "seed": 42,
+    "lift_m": 0.12074209653520707,
+    "stable_success_frames": 10,
+    "passed": true
+  },
+  {
+    "seed": 7,
+    "lift_m": 0.12113084126834661,
+    "stable_success_frames": 10,
+    "passed": true
+  }
+]

@@ -1,0 +1,114 @@
+Loading weights from local directory
+
+-----------------------------------------------------------------------------
+name:[Tabletop] dt:[0.002] HZ:[500]
+ n_qpos:[22] n_qvel:[20] n_qacc:[20] n_ctrl:[7]
+ integrator:[IMPLICITFAST]
+
+n_body:[22]
+ [0/22] [world] mass:[0.00]kg
+ [1/22] [front_object_table] mass:[1.00]kg
+ [2/22] [camera] mass:[0.00]kg
+ [3/22] [camera2] mass:[0.00]kg
+ [4/22] [camera3] mass:[0.00]kg
+ [5/22] [piper_x_base] mass:[1.02]kg
+ [6/22] [link1] mass:[0.71]kg
+ [7/22] [link2] mass:[1.16]kg
+ [8/22] [link3] mass:[0.67]kg
+ [9/22] [link4] mass:[0.39]kg
+ [10/22] [link5] mass:[0.35]kg
+ [11/22] [link6] mass:[0.01]kg
+ [12/22] [flange_link] mass:[0.04]kg
+ [13/22] [gripper_base] mass:[0.45]kg
+ [14/22] [camera_center] mass:[0.00]kg
+ [15/22] [tcp_link] mass:[0.00]kg
+ [16/22] [gripper_link1] mass:[0.03]kg
+ [17/22] [gripper_link2] mass:[0.03]kg
+ [18/22] [body_obj_mug_5] mass:[0.00]kg
+ [19/22] [object_mug_5] mass:[0.08]kg
+ [20/22] [body_obj_plate_11] mass:[0.00]kg
+ [21/22] [object_plate_11] mass:[0.10]kg
+body_total_mass:[6.03]kg
+
+n_geom:[91]
+geom_names:['floor', 'front_object_table', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+
+n_mesh:[77]
+mesh_names:['base_link', 'link1', 'link2', 'link3', 'link4', 'link5', 'link6', 'flange', 'gripper_base', 'gripper_finger', 'gripper_finger2', 'mug_5_normalized_0_vis', 'mug_5_normalized_collision_22._coll', 'mug_5_normalized_collision_23._coll', 'mug_5_normalized_collision_21._coll', 'mug_5_normalized_collision_20._coll', 'mug_5_normalized_collision_24._coll', 'mug_5_normalized_collision_30._coll', 'mug_5_normalized_collision_18._coll', 'mug_5_normalized_collision_19._coll', 'mug_5_normalized_collision_31._coll', 'mug_5_normalized_collision_25._coll', 'mug_5_normalized_collision_27._coll', 'mug_5_normalized_collision_26._coll', 'mug_5_normalized_collision_9._coll', 'mug_5_normalized_collision_8._coll', 'mug_5_normalized_collision_6._coll', 'mug_5_normalized_collision_7._coll', 'mug_5_normalized_collision_5._coll', 'mug_5_normalized_collision_4._coll', 'mug_5_normalized_collision_0._coll', 'mug_5_normalized_collision_1._coll', 'mug_5_normalized_collision_3._coll', 'mug_5_normalized_collision_2._coll', 'mug_5_normalized_collision_17._coll', 'mug_5_normalized_collision_16._coll', 'mug_5_normalized_collision_28._coll', 'mug_5_normalized_collision_14._coll', 'mug_5_normalized_collision_15._coll', 'mug_5_normalized_collision_29._coll', 'mug_5_normalized_collision_11._coll', 'mug_5_normalized_collision_10._coll', 'mug_5_normalized_collision_12._coll', 'mug_5_normalized_collision_13._coll', 'plate_11_normalized_0_vis', 'plate_11_normalized_collision_22._coll', 'plate_11_normalized_collision_23._coll', 'plate_11_normalized_collision_21._coll', 'plate_11_normalized_collision_20._coll', 'plate_11_normalized_collision_24._coll', 'plate_11_normalized_collision_30._coll', 'plate_11_normalized_collision_18._coll', 'plate_11_normalized_collision_19._coll', 'plate_11_normalized_collision_31._coll', 'plate_11_normalized_collision_25._coll', 'plate_11_normalized_collision_27._coll', 'plate_11_normalized_collision_26._coll', 'plate_11_normalized_collision_9._coll', 'plate_11_normalized_collision_8._coll', 'plate_11_normalized_collision_6._coll', 'plate_11_normalized_collision_7._coll', 'plate_11_normalized_collision_5._coll', 'plate_11_normalized_collision_4._coll', 'plate_11_normalized_collision_0._coll', 'plate_11_normalized_collision_1._coll', 'plate_11_normalized_collision_3._coll', 'plate_11_normalized_collision_2._coll', 'plate_11_normalized_collision_17._coll', 'plate_11_normalized_collision_16._coll', 'plate_11_normalized_collision_28._coll', 'plate_11_normalized_collision_14._coll', 'plate_11_normalized_collision_15._coll', 'plate_11_normalized_collision_29._coll', 'plate_11_normalized_collision_11._coll', 'plate_11_normalized_collision_10._coll', 'plate_11_normalized_collision_12._coll', 'plate_11_normalized_collision_13._coll']
+
+n_joint:[10]
+ [0/10] [joint1] axis:[0. 0. 1.]
+ [1/10] [joint2] axis:[0. 0. 1.]
+ [2/10] [joint3] axis:[0. 0. 1.]
+ [3/10] [joint4] axis:[0. 0. 1.]
+ [4/10] [joint5] axis:[0. 0. 1.]
+ [5/10] [joint6] axis:[0. 0. 1.]
+ [6/10] [gripper_joint1] axis:[0. 0. 1.]
+ [7/10] [gripper_joint2] axis:[ 0.  0. -1.]
+ [8/10] [None] axis:[0. 0. 1.]
+ [9/10] [None] axis:[0. 0. 1.]
+
+n_dof:[20] (=number of rows of Jacobian)
+ [0/20] [None] attached joint:[joint1] body:[link1]
+ [1/20] [None] attached joint:[joint2] body:[link2]
+ [2/20] [None] attached joint:[joint3] body:[link3]
+ [3/20] [None] attached joint:[joint4] body:[link4]
+ [4/20] [None] attached joint:[joint5] body:[link5]
+ [5/20] [None] attached joint:[joint6] body:[link6]
+ [6/20] [None] attached joint:[gripper_joint1] body:[gripper_link1]
+ [7/20] [None] attached joint:[gripper_joint2] body:[gripper_link2]
+ [8/20] [None] attached joint:[None] body:[body_obj_mug_5]
+ [9/20] [None] attached joint:[None] body:[body_obj_mug_5]
+ [10/20] [None] attached joint:[None] body:[body_obj_mug_5]
+ [11/20] [None] attached joint:[None] body:[body_obj_mug_5]
+ [12/20] [None] attached joint:[None] body:[body_obj_mug_5]
+ [13/20] [None] attached joint:[None] body:[body_obj_mug_5]
+ [14/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [15/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [16/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [17/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [18/20] [None] attached joint:[None] body:[body_obj_plate_11]
+ [19/20] [None] attached joint:[None] body:[body_obj_plate_11]
+
+Free joint information. n_free_joint:[2]
+ [0/2] [None] body_name_attached:[body_obj_mug_5]
+ [1/2] [None] body_name_attached:[body_obj_plate_11]
+
+Revolute joint information. n_rev_joint:[6]
+ [0/6] [joint1] range:[-2.618]~[2.618]
+ [1/6] [joint2] range:[0.000]~[3.142]
+ [2/6] [joint3] range:[-2.967]~[0.000]
+ [3/6] [joint4] range:[-1.553]~[1.553]
+ [4/6] [joint5] range:[-1.553]~[1.553]
+ [5/6] [joint6] range:[-2.967]~[2.967]
+
+Prismatic joint information. n_pri_joint:[2]
+ [0/2] [gripper_joint1] range:[0.000]~[0.050]
+ [1/2] [gripper_joint2] range:[-0.050]~[0.000]
+
+Control information. n_ctrl:[7]
+ [0/7] [actuator_joint1] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [1/7] [actuator_joint2] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [2/7] [actuator_joint3] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [3/7] [actuator_joint4] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [4/7] [actuator_joint5] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [5/7] [actuator_joint6] range:[0.000]~[0.000] gear:[1.00] type:[JOINT]
+ [6/7] [actuator_gripper] range:[0.000]~[0.050] gear:[1.00] type:[JOINT]
+
+Camera information. n_cam:[4]
+ [0/4] [agentview] fov:[60.0]
+ [1/4] [topview] fov:[90.0]
+ [2/4] [sideview] fov:[90.0]
+ [3/4] [egocentric] fov:[90.0]
+
+n_sensor:[0]
+sensor_names:[]
+n_site:[6]
+site_names:['bottom_site_mug_5', 'top_site_mug_5', 'horizontal_radius_site_mug_5', 'bottom_site_plate_11', 'top_site_plate_11', 'horizontal_radius_site_plate_11']
+-----------------------------------------------------------------------------
+env:[Tabletop] reset
+env:[Tabletop] reset
+env:[Tabletop] initalize viewer
+env:[Tabletop] reset
+DONE INITIALIZATION
+{'robot': 'piper_x', 'steps_executed': 10, 'success': False}

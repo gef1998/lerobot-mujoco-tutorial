@@ -174,6 +174,8 @@ def solve_ik(
         reset_env       = False,
         render          = False,
         render_every    = 1,
+        stall_iterations = None,
+        stall_tolerance  = 1e-6,
     ):
     """ 
         Solve Inverse Kinematics
@@ -205,6 +207,7 @@ def solve_ik(
     )
     # Loop
     q_curr = env.get_qpos_joints(joint_names=joint_names_for_ik)
+    best_error, best_q, best_stack, stalled = np.inf, q_curr.copy(), None, 0
     for ik_tick in range(max_ik_tick):
         dq,ik_err_stack = get_dq_from_ik_info(
             env            = env,
@@ -214,6 +217,16 @@ def solve_ik(
             th             = ik_th,
             joint_idxs_jac = joint_idxs_jac,
         )
+        if stall_iterations is not None:
+            # This error belongs to q_curr BEFORE applying dq. Retain that exact
+            # evaluated state so early stopping cannot return a worse iterate.
+            error = float(np.linalg.norm(ik_err_stack))
+            improvement = best_error - error
+            if error < best_error:
+                best_error, best_q, best_stack = error, q_curr.copy(), ik_err_stack.copy()
+            stalled = 0 if improvement > stall_tolerance else stalled + 1
+            if error < ik_err_th or stalled >= stall_iterations:
+                break
         q_curr = q_curr + dq[joint_idxs_jac] # update
         q_curr = np.clip(q_curr,q_mins,q_maxs) # clip
         env.forward(q=q_curr,joint_idxs=joint_idxs_fwd,increase_tick=False) # fk
@@ -225,6 +238,10 @@ def solve_ik(
             if ik_tick%render_every==0:
                 plot_ik_info(env,ik_info)
                 env.render()
+    if stall_iterations is not None and best_stack is not None:
+        q_curr, ik_err_stack, ik_err = best_q, best_stack, best_error
+        if not restore_state:
+            env.forward(q=q_curr, joint_idxs=joint_idxs_fwd, increase_tick=False)
     # Print if IK error is too high
     if verbose_warning and ik_err > ik_err_th:
         print ("ik_err:[%.4f] is higher than ik_err_th:[%.4f]."%

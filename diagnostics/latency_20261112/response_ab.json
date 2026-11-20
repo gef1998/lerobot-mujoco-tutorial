@@ -1,0 +1,182 @@
+[
+  {
+    "damping": 5.0,
+    "axis": "x",
+    "requested_step_mm": 3.5,
+    "final_step_mm": 2.7614108734868026,
+    "time_to_0p5mm_sim_ms": 28,
+    "t10_sim_ms": 20,
+    "t90_sim_ms": 112,
+    "overshoot_mm": 0.0009752765487980319
+  },
+  {
+    "damping": 5.0,
+    "axis": "y",
+    "requested_step_mm": 3.5,
+    "final_step_mm": 2.5804134759154804,
+    "time_to_0p5mm_sim_ms": 42,
+    "t10_sim_ms": 28,
+    "t90_sim_ms": 142,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 5.0,
+    "axis": "z",
+    "requested_step_mm": 3.5,
+    "final_step_mm": 2.3740689351228195,
+    "time_to_0p5mm_sim_ms": 42,
+    "t10_sim_ms": 28,
+    "t90_sim_ms": 140,
+    "overshoot_mm": 0.0011208413687180396
+  },
+  {
+    "damping": 5.0,
+    "axis": "x",
+    "requested_step_mm": 7.0,
+    "final_step_mm": 6.34048151018135,
+    "time_to_0p5mm_sim_ms": 20,
+    "t10_sim_ms": 22,
+    "t90_sim_ms": 114,
+    "overshoot_mm": 0.0014394928887773162
+  },
+  {
+    "damping": 5.0,
+    "axis": "y",
+    "requested_step_mm": 7.0,
+    "final_step_mm": 6.386228459054984,
+    "time_to_0p5mm_sim_ms": 26,
+    "t10_sim_ms": 28,
+    "t90_sim_ms": 142,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 5.0,
+    "axis": "z",
+    "requested_step_mm": 7.0,
+    "final_step_mm": 5.974636427757529,
+    "time_to_0p5mm_sim_ms": 26,
+    "t10_sim_ms": 28,
+    "t90_sim_ms": 154,
+    "overshoot_mm": 0.0008907786223089076
+  },
+  {
+    "damping": 5.0,
+    "axis": "x",
+    "requested_step_mm": 20.0,
+    "final_step_mm": 19.555363993095654,
+    "time_to_0p5mm_sim_ms": 14,
+    "t10_sim_ms": 24,
+    "t90_sim_ms": 116,
+    "overshoot_mm": 0.0006502665030883037
+  },
+  {
+    "damping": 5.0,
+    "axis": "y",
+    "requested_step_mm": 20.0,
+    "final_step_mm": 20.46261150515379,
+    "time_to_0p5mm_sim_ms": 14,
+    "t10_sim_ms": 28,
+    "t90_sim_ms": 142,
+    "overshoot_mm": 2.5716866899894164e-06
+  },
+  {
+    "damping": 5.0,
+    "axis": "z",
+    "requested_step_mm": 20.0,
+    "final_step_mm": 21.178972951819365,
+    "time_to_0p5mm_sim_ms": 14,
+    "t10_sim_ms": 30,
+    "t90_sim_ms": 180,
+    "overshoot_mm": 0.016583748045806423
+  },
+  {
+    "damping": 8.0,
+    "axis": "x",
+    "requested_step_mm": 3.5,
+    "final_step_mm": 2.7425155785608113,
+    "time_to_0p5mm_sim_ms": 32,
+    "t10_sim_ms": 22,
+    "t90_sim_ms": 216,
+    "overshoot_mm": 1.405625615902295e-08
+  },
+  {
+    "damping": 8.0,
+    "axis": "y",
+    "requested_step_mm": 3.5,
+    "final_step_mm": 2.3731359748250207,
+    "time_to_0p5mm_sim_ms": 46,
+    "t10_sim_ms": 30,
+    "t90_sim_ms": 196,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 8.0,
+    "axis": "z",
+    "requested_step_mm": 3.5,
+    "final_step_mm": 2.2221354158624695,
+    "time_to_0p5mm_sim_ms": 46,
+    "t10_sim_ms": 28,
+    "t90_sim_ms": 200,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 8.0,
+    "axis": "x",
+    "requested_step_mm": 7.0,
+    "final_step_mm": 6.346290001180255,
+    "time_to_0p5mm_sim_ms": 22,
+    "t10_sim_ms": 24,
+    "t90_sim_ms": 220,
+    "overshoot_mm": 8.401668250002103e-09
+  },
+  {
+    "damping": 8.0,
+    "axis": "y",
+    "requested_step_mm": 7.0,
+    "final_step_mm": 5.873382495844548,
+    "time_to_0p5mm_sim_ms": 26,
+    "t10_sim_ms": 30,
+    "t90_sim_ms": 196,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 8.0,
+    "axis": "z",
+    "requested_step_mm": 7.0,
+    "final_step_mm": 5.365019622452394,
+    "time_to_0p5mm_sim_ms": 28,
+    "t10_sim_ms": 28,
+    "t90_sim_ms": 204,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 8.0,
+    "axis": "x",
+    "requested_step_mm": 20.0,
+    "final_step_mm": 19.70293275526891,
+    "time_to_0p5mm_sim_ms": 14,
+    "t10_sim_ms": 26,
+    "t90_sim_ms": 224,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 8.0,
+    "axis": "y",
+    "requested_step_mm": 20.0,
+    "final_step_mm": 18.824032196773928,
+    "time_to_0p5mm_sim_ms": 14,
+    "t10_sim_ms": 30,
+    "t90_sim_ms": 196,
+    "overshoot_mm": 0.0
+  },
+  {
+    "damping": 8.0,
+    "axis": "z",
+    "requested_step_mm": 20.0,
+    "final_step_mm": 18.883570006809848,
+    "time_to_0p5mm_sim_ms": 14,
+    "t10_sim_ms": 32,
+    "t90_sim_ms": 212,
+    "overshoot_mm": 0.0
+  }
+]

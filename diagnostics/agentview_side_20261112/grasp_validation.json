@@ -1,0 +1,11 @@
+{
+  "lift_m": 0.09840453910223468,
+  "cup_tcp_xy_distance_m": 0.00457315070479403,
+  "passed": true,
+  "camera_position": [
+    -0.15,
+    -0.7,
+    1.35
+  ],
+  "camera_fovy": 50.0
+}

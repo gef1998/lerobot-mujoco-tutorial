@@ -1,0 +1,35 @@
+[
+  {
+    "axis": "X",
+    "target_mm": 2,
+    "threshold_mm_to_sim_ms": {
+      "0.2": 34.0,
+      "0.5": 72.0,
+      "1.0": 420.0,
+      "1.8": null
+    },
+    "end_movement_mm": 1.0090628420897363
+  },
+  {
+    "axis": "Y",
+    "target_mm": 2,
+    "threshold_mm_to_sim_ms": {
+      "0.2": 50.0,
+      "0.5": 106.0,
+      "1.0": null,
+      "1.8": null
+    },
+    "end_movement_mm": 0.8302217491992219
+  },
+  {
+    "axis": "Z",
+    "target_mm": 2,
+    "threshold_mm_to_sim_ms": {
+      "0.2": 46.0,
+      "0.5": 94.0,
+      "1.0": null,
+      "1.8": null
+    },
+    "end_movement_mm": 0.9057663508530434
+  }
+]

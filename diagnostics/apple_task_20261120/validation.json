@@ -1,0 +1,35 @@
+{
+  "task": "apple_on_plate_v1",
+  "apple_mass_kg": 0.15,
+  "gripper_kp": 120,
+  "actuator_force_limit_N": 10,
+  "contact_dimensions": 6,
+  "task_tests_passed": 5,
+  "pipeline_tests_passed": 8,
+  "physical_place": [
+    {
+      "seed": 0,
+      "lift_m": 0.12027202216094235,
+      "stable_success_frames": 10,
+      "passed": true
+    },
+    {
+      "seed": 42,
+      "lift_m": 0.12074209653520707,
+      "stable_success_frames": 10,
+      "passed": true
+    },
+    {
+      "seed": 7,
+      "lift_m": 0.12113084126834661,
+      "stable_success_frames": 10,
+      "passed": true
+    }
+  ],
+  "backup": "/tmp/piper_before_apple_20261120_115833",
+  "preserved_user_configuration": [
+    "agentview pose",
+    "HOME_P=[0.3,0,1.0]"
+  ],
+  "known_preexisting_configuration_issue": "HOME_P z=1.0 with downward orientation reaches joint limit; z=0.97 is reachable. Historical fixed-camera/home calibration tests are not part of the 13 task/pipeline checks."
+}

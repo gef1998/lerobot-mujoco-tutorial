@@ -1,0 +1,5 @@
+step=1/3 loss=90.207634
+step=2/3 loss=77.253815
+step=3/3 loss=59.997330
+Loading weights from local directory
+{'steps': 3, 'losses': [90.20763397216797, 77.25381469726562, 59.99732971191406], 'robot': 'piper_x', 'seed': 42, 'total_episodes': 1, 'total_frames': 15, 'dataset_version': 'v3.0', 'dataset_root': '/tmp/piper_smoke_low_latency_20261112', 'checkpoint': '/home/amax/lerobot-mujoco-tutorial/ckpt/piper_low_latency_smoke_20261112', 'reloaded_action_shape': [2, 7]}

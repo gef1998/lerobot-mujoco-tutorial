@@ -1,0 +1,19 @@
+<!-- Piper-only table; agentview calibration is in example_scene_piper_x.xml. -->
+<mujocoinclude>
+    <asset>
+        <texture type="2d" name="light_wood" file="../tabletop/mesh/light_wood_v3.png" />
+        <material name="wood_table_mat" texture="light_wood" specular="0.5" shininess="0.5" rgba="0.5 0.5 0.5 1" />
+    </asset>
+    <worldbody>
+        <body name="front_object_table" pos="0 0 0" euler="0 0 0">
+            <geom name="front_object_table" size="1.0 0.7 0.4" pos="0.5 0 0.4" type="box" material="wood_table_mat" />
+            <inertial pos="0 0 0" mass="1" diaginertia="0 0 0" />
+            <body name="camera2" pos="0.5 0.0 1.8">
+                <camera name="topview" pos="0 0 0" xyaxes="0 -1 0 1 0 0" fovy="90" />
+            </body>
+            <body name="camera3" pos="0.3 -0.7 1.3">
+                <camera name="sideview" pos="0 0 0" xyaxes="1 0 0 0 0 1" fovy="90" />
+            </body>
+        </body>
+    </worldbody>
+</mujocoinclude>

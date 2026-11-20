@@ -1,0 +1,656 @@
+Validate all meta data:   0%|          | 0/2 [00:00<?, ?it/s]Validate all meta data: 100%|██████████| 2/2 [00:00<00:00, 25266.89it/s]
+Copy data and videos:   0%|          | 0/2 [00:00<?, ?it/s]
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 273 examples [00:00, 932.76 examples/s][AGenerating train split: 595 examples [00:00, 1813.44 examples/s]
+
+Map:   0%|          | 0/595 [00:00<?, ? examples/s][A
+Map:  13%|█▎        | 80/595 [00:00<00:00, 777.96 examples/s][A
+Map:  28%|██▊       | 167/595 [00:00<00:00, 824.14 examples/s][A
+Map:  42%|████▏     | 251/595 [00:00<00:00, 827.54 examples/s][A
+Map:  63%|██████▎   | 375/595 [00:00<00:00, 823.88 examples/s][A
+Map:  84%|████████▎ | 497/595 [00:00<00:00, 815.89 examples/s][A
+Map:  97%|█████████▋| 579/595 [00:00<00:00, 812.52 examples/s][AMap: 100%|██████████| 595/595 [00:00<00:00, 627.93 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 288 examples [00:00, 998.46 examples/s][AGenerating train split: 575 examples [00:00, 1811.67 examples/s]
+
+Map:   0%|          | 0/575 [00:00<?, ? examples/s][A
+Map:  14%|█▍        | 82/575 [00:00<00:00, 798.33 examples/s][A
+Map:  30%|███       | 173/575 [00:00<00:00, 858.83 examples/s][A
+Map:  46%|████▌     | 265/575 [00:00<00:00, 879.70 examples/s][A
+Map:  68%|██████▊   | 391/575 [00:00<00:00, 854.85 examples/s][A
+Map:  90%|█████████ | 519/575 [00:00<00:00, 848.30 examples/s][AMap: 100%|██████████| 575/575 [00:00<00:00, 647.57 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 405 examples [00:00, 1713.68 examples/s][AGenerating train split: 405 examples [00:00, 1689.68 examples/s]
+
+Map:   0%|          | 0/405 [00:00<?, ? examples/s][A
+Map:  20%|██        | 81/405 [00:00<00:00, 784.52 examples/s][A
+Map:  48%|████▊     | 196/405 [00:00<00:00, 767.59 examples/s][A
+Map:  70%|██████▉   | 282/405 [00:00<00:00, 799.83 examples/s][A
+Map:  92%|█████████▏| 373/405 [00:00<00:00, 837.89 examples/s][AMap: 100%|██████████| 405/405 [00:00<00:00, 641.35 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 398 examples [00:00, 3188.99 examples/s][AGenerating train split: 398 examples [00:00, 3174.84 examples/s]
+
+Map:   0%|          | 0/398 [00:00<?, ? examples/s][A
+Map:  24%|██▍       | 95/398 [00:00<00:00, 923.09 examples/s][A
+Map:  47%|████▋     | 189/398 [00:00<00:00, 928.09 examples/s][A
+Map:  80%|████████  | 319/398 [00:00<00:00, 888.69 examples/s][AMap: 100%|██████████| 398/398 [00:00<00:00, 669.00 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 382 examples [00:00, 2654.29 examples/s][AGenerating train split: 382 examples [00:00, 2643.21 examples/s]
+
+Map:   0%|          | 0/382 [00:00<?, ? examples/s][A
+Map:  25%|██▍       | 95/382 [00:00<00:00, 928.30 examples/s][A
+Map:  50%|█████     | 191/382 [00:00<00:00, 941.17 examples/s][A
+Map:  85%|████████▍ | 324/382 [00:00<00:00, 907.17 examples/s][AMap: 100%|██████████| 382/382 [00:00<00:00, 628.24 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 412 examples [00:00, 2739.80 examples/s][AGenerating train split: 412 examples [00:00, 2697.36 examples/s]
+
+Map:   0%|          | 0/412 [00:00<?, ? examples/s][A
+Map:  23%|██▎       | 93/412 [00:00<00:00, 912.43 examples/s][A
+Map:  46%|████▌     | 189/412 [00:00<00:00, 932.50 examples/s][A
+Map:  78%|███████▊  | 320/412 [00:00<00:00, 893.65 examples/s][A
+Map: 100%|██████████| 412/412 [00:00<00:00, 572.29 examples/s][AMap: 100%|██████████| 412/412 [00:00<00:00, 653.98 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 496 examples [00:00, 2582.31 examples/s][AGenerating train split: 496 examples [00:00, 2523.68 examples/s]
+
+Map:   0%|          | 0/496 [00:00<?, ? examples/s][A
+Map:  17%|█▋        | 85/496 [00:00<00:00, 835.94 examples/s][A
+Map:  35%|███▌      | 176/496 [00:00<00:00, 868.23 examples/s][A
+Map:  60%|██████    | 299/496 [00:00<00:00, 827.76 examples/s][A
+Map:  78%|███████▊  | 389/496 [00:00<00:00, 848.08 examples/s][A
+Map:  98%|█████████▊| 488/496 [00:00<00:00, 891.94 examples/s][AMap: 100%|██████████| 496/496 [00:00<00:00, 707.46 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 316 examples [00:00, 1447.18 examples/s][AGenerating train split: 646 examples [00:00, 2586.89 examples/s]
+
+Map:   0%|          | 0/646 [00:00<?, ? examples/s][A
+Map:  13%|█▎        | 82/646 [00:00<00:00, 803.25 examples/s][A
+Map:  27%|██▋       | 177/646 [00:00<00:00, 882.91 examples/s][A
+Map:  42%|████▏     | 274/646 [00:00<00:00, 917.75 examples/s][A
+Map:  62%|██████▏   | 402/646 [00:00<00:00, 884.03 examples/s][A
+Map:  77%|███████▋  | 496/646 [00:00<00:00, 898.90 examples/s][A
+Map:  91%|█████████ | 589/646 [00:00<00:00, 904.60 examples/s][AMap: 100%|██████████| 646/646 [00:00<00:00, 675.89 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 437 examples [00:00, 2917.54 examples/s][AGenerating train split: 437 examples [00:00, 2904.24 examples/s]
+
+Map:   0%|          | 0/437 [00:00<?, ? examples/s][A
+Map:  21%|██▏       | 93/437 [00:00<00:00, 906.35 examples/s][A
+Map:  43%|████▎     | 186/437 [00:00<00:00, 914.42 examples/s][A
+Map:  64%|██████▍   | 280/437 [00:00<00:00, 919.94 examples/s][A
+Map:  95%|█████████▍| 414/437 [00:00<00:00, 899.60 examples/s][AMap: 100%|██████████| 437/437 [00:00<00:00, 689.80 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 378 examples [00:00, 1705.16 examples/s][AGenerating train split: 708 examples [00:00, 2703.68 examples/s]
+
+Map:   0%|          | 0/708 [00:00<?, ? examples/s][A
+Map:  12%|█▏        | 82/708 [00:00<00:00, 795.68 examples/s][A
+Map:  24%|██▍       | 170/708 [00:00<00:00, 841.50 examples/s][A
+Map:  37%|███▋      | 261/708 [00:00<00:00, 868.19 examples/s][A
+Map:  49%|████▉     | 350/708 [00:00<00:00, 872.22 examples/s][A
+Map:  67%|██████▋   | 474/708 [00:00<00:00, 846.97 examples/s][A
+Map:  85%|████████▍ | 601/708 [00:00<00:00, 839.63 examples/s][A
+Map:  98%|█████████▊| 692/708 [00:00<00:00, 858.10 examples/s][AMap: 100%|██████████| 708/708 [00:01<00:00, 649.46 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 305 examples [00:00, 1392.34 examples/s][AGenerating train split: 649 examples [00:00, 2518.15 examples/s]
+
+Map:   0%|          | 0/649 [00:00<?, ? examples/s][A
+Map:  11%|█         | 72/649 [00:00<00:00, 699.65 examples/s][A
+Map:  24%|██▍       | 159/649 [00:00<00:00, 792.82 examples/s][A
+Map:  37%|███▋      | 242/649 [00:00<00:00, 804.09 examples/s][A
+Map:  50%|█████     | 326/649 [00:00<00:00, 815.28 examples/s][A
+Map:  63%|██████▎   | 409/649 [00:00<00:00, 819.70 examples/s][A
+Map:  80%|████████  | 522/649 [00:00<00:00, 789.56 examples/s][A
+Map:  94%|█████████▍| 610/649 [00:00<00:00, 812.44 examples/s][AMap: 100%|██████████| 649/649 [00:01<00:00, 587.36 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 274 examples [00:00, 1550.10 examples/s][AGenerating train split: 600 examples [00:00, 2787.25 examples/s]
+
+Map:   0%|          | 0/600 [00:00<?, ? examples/s][A
+Map:  13%|█▎        | 79/600 [00:00<00:00, 767.26 examples/s][A
+Map:  27%|██▋       | 164/600 [00:00<00:00, 809.42 examples/s][A
+Map:  41%|████      | 246/600 [00:00<00:00, 811.50 examples/s][A
+Map:  55%|█████▍    | 328/600 [00:00<00:00, 811.59 examples/s][A
+Map:  69%|██████▊   | 412/600 [00:00<00:00, 818.78 examples/s][A
+Map:  83%|████████▎ | 498/600 [00:00<00:00, 829.11 examples/s][A
+Map:  97%|█████████▋| 584/600 [00:00<00:00, 835.26 examples/s][AMap: 100%|██████████| 600/600 [00:00<00:00, 614.95 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 353 examples [00:00, 1359.50 examples/s][AGenerating train split: 708 examples [00:00, 2309.57 examples/s]
+
+Map:   0%|          | 0/708 [00:00<?, ? examples/s][A
+Map:  11%|█         | 79/708 [00:00<00:00, 769.54 examples/s][A
+Map:  23%|██▎       | 165/708 [00:00<00:00, 816.89 examples/s][A
+Map:  35%|███▌      | 250/708 [00:00<00:00, 830.17 examples/s][A
+Map:  53%|█████▎    | 377/708 [00:00<00:00, 832.28 examples/s][A
+Map:  70%|██████▉   | 494/708 [00:00<00:00, 808.82 examples/s][A
+Map:  87%|████████▋ | 615/708 [00:00<00:00, 803.78 examples/s][A
+Map:  99%|█████████▉| 701/708 [00:00<00:00, 815.34 examples/s][AMap: 100%|██████████| 708/708 [00:01<00:00, 590.29 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 302 examples [00:00, 1627.61 examples/s][AGenerating train split: 611 examples [00:00, 2709.91 examples/s]
+
+Map:   0%|          | 0/611 [00:00<?, ? examples/s][A
+Map:  13%|█▎        | 81/611 [00:00<00:00, 798.06 examples/s][A
+Map:  28%|██▊       | 173/611 [00:00<00:00, 861.99 examples/s][A
+Map:  48%|████▊     | 295/611 [00:00<00:00, 828.50 examples/s][A
+Map:  63%|██████▎   | 385/611 [00:00<00:00, 847.01 examples/s][A
+Map:  82%|████████▏ | 501/611 [00:00<00:00, 806.32 examples/s][A
+Map:  95%|█████████▌| 583/611 [00:00<00:00, 806.68 examples/s][AMap: 100%|██████████| 611/611 [00:01<00:00, 605.56 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 325 examples [00:00, 1400.47 examples/s][AGenerating train split: 668 examples [00:00, 2517.79 examples/s]
+
+Map:   0%|          | 0/668 [00:00<?, ? examples/s][A
+Map:  10%|█         | 68/668 [00:00<00:00, 669.03 examples/s][A
+Map:  23%|██▎       | 154/668 [00:00<00:00, 779.41 examples/s][A
+Map:  35%|███▌      | 237/668 [00:00<00:00, 798.64 examples/s][A
+Map:  48%|████▊     | 323/668 [00:00<00:00, 819.67 examples/s][A
+Map:  62%|██████▏   | 411/668 [00:00<00:00, 836.08 examples/s][A
+Map:  80%|███████▉  | 534/668 [00:00<00:00, 825.51 examples/s][A
+Map:  93%|█████████▎| 618/668 [00:00<00:00, 825.97 examples/s][AMap: 100%|██████████| 668/668 [00:01<00:00, 597.43 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 401 examples [00:00, 2213.22 examples/s][AGenerating train split: 401 examples [00:00, 2205.64 examples/s]
+
+Map:   0%|          | 0/401 [00:00<?, ? examples/s][A
+Map:  17%|█▋        | 70/401 [00:00<00:00, 663.44 examples/s][A
+Map:  38%|███▊      | 152/401 [00:00<00:00, 747.92 examples/s][A
+Map:  58%|█████▊    | 234/401 [00:00<00:00, 775.77 examples/s][A
+Map:  78%|███████▊  | 314/401 [00:00<00:00, 782.66 examples/s][A
+Map: 100%|█████████▉| 399/401 [00:00<00:00, 802.04 examples/s][AMap: 100%|██████████| 401/401 [00:00<00:00, 636.05 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 367 examples [00:00, 1488.78 examples/s][AGenerating train split: 659 examples [00:00, 2227.39 examples/s]
+
+Map:   0%|          | 0/659 [00:00<?, ? examples/s][A
+Map:  14%|█▍        | 92/659 [00:00<00:00, 899.25 examples/s][A
+Map:  33%|███▎      | 219/659 [00:00<00:00, 859.48 examples/s][A
+Map:  47%|████▋     | 309/659 [00:00<00:00, 871.23 examples/s][A
+Map:  61%|██████    | 401/659 [00:00<00:00, 886.60 examples/s][A
+Map:  75%|███████▍  | 492/659 [00:00<00:00, 893.01 examples/s][A
+Map:  94%|█████████▍| 621/659 [00:00<00:00, 870.67 examples/s][AMap: 100%|██████████| 659/659 [00:00<00:00, 696.99 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 296 examples [00:00, 1816.86 examples/s][AGenerating train split: 639 examples [00:00, 3224.99 examples/s]
+
+Map:   0%|          | 0/639 [00:00<?, ? examples/s][A
+Map:  14%|█▍        | 91/639 [00:00<00:00, 888.01 examples/s][A
+Map:  29%|██▉       | 185/639 [00:00<00:00, 913.39 examples/s][A
+Map:  49%|████▉     | 314/639 [00:00<00:00, 880.63 examples/s][A
+Map:  69%|██████▊   | 439/639 [00:00<00:00, 853.14 examples/s][A
+Map:  89%|████████▊ | 567/639 [00:00<00:00, 850.49 examples/s][AMap: 100%|██████████| 639/639 [00:00<00:00, 679.91 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 362 examples [00:00, 1717.88 examples/s][AGenerating train split: 706 examples [00:00, 2935.69 examples/s]
+
+Map:   0%|          | 0/706 [00:00<?, ? examples/s][A
+Map:  10%|█         | 74/706 [00:00<00:00, 725.26 examples/s][A
+Map:  24%|██▍       | 169/706 [00:00<00:00, 848.64 examples/s][A
+Map:  37%|███▋      | 259/706 [00:00<00:00, 869.44 examples/s][A
+Map:  49%|████▉     | 346/706 [00:00<00:00, 865.57 examples/s][A
+Map:  66%|██████▌   | 467/706 [00:00<00:00, 837.32 examples/s][A
+Map:  83%|████████▎ | 587/706 [00:00<00:00, 817.81 examples/s][A
+Map: 100%|██████████| 706/706 [00:01<00:00, 550.58 examples/s][AMap: 100%|██████████| 706/706 [00:01<00:00, 667.46 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 307 examples [00:00, 1588.16 examples/s][AGenerating train split: 674 examples [00:00, 2929.95 examples/s]
+
+Map:   0%|          | 0/674 [00:00<?, ? examples/s][A
+Map:  10%|▉         | 67/674 [00:00<00:00, 651.96 examples/s][A
+Map:  24%|██▍       | 161/674 [00:00<00:00, 810.19 examples/s][A
+Map:  37%|███▋      | 251/674 [00:00<00:00, 848.05 examples/s][A
+Map:  51%|█████     | 341/674 [00:00<00:00, 862.31 examples/s][A
+Map:  64%|██████▍   | 432/674 [00:00<00:00, 873.71 examples/s][A
+Map:  77%|███████▋  | 522/674 [00:00<00:00, 879.91 examples/s][A
+Map:  91%|█████████ | 612/674 [00:00<00:00, 883.63 examples/s][AMap: 100%|██████████| 674/674 [00:00<00:00, 754.63 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 312 examples [00:00, 1625.57 examples/s][AGenerating train split: 629 examples [00:00, 2818.69 examples/s]
+
+Map:   0%|          | 0/629 [00:00<?, ? examples/s][A
+Map:  14%|█▍        | 91/629 [00:00<00:00, 893.58 examples/s][A
+Map:  34%|███▍      | 213/629 [00:00<00:00, 827.97 examples/s][A
+Map:  48%|████▊     | 301/629 [00:00<00:00, 844.84 examples/s][A
+Map:  62%|██████▏   | 388/629 [00:00<00:00, 852.20 examples/s][A
+Map:  76%|███████▌  | 475/629 [00:00<00:00, 857.34 examples/s][A
+Map:  90%|████████▉ | 564/629 [00:00<00:00, 864.28 examples/s][AMap: 100%|██████████| 629/629 [00:00<00:00, 748.89 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 379 examples [00:00, 2043.27 examples/s][AGenerating train split: 720 examples [00:00, 3325.96 examples/s]
+
+Map:   0%|          | 0/720 [00:00<?, ? examples/s][A
+Map:  10%|█         | 74/720 [00:00<00:00, 722.07 examples/s][A
+Map:  23%|██▎       | 165/720 [00:00<00:00, 825.42 examples/s][A
+Map:  35%|███▌      | 254/720 [00:00<00:00, 851.63 examples/s][A
+Map:  48%|████▊     | 342/720 [00:00<00:00, 860.34 examples/s][A
+Map:  60%|█████▉    | 431/720 [00:00<00:00, 868.69 examples/s][A
+Map:  72%|███████▏  | 520/720 [00:00<00:00, 873.69 examples/s][A
+Map:  85%|████████▍ | 610/720 [00:00<00:00, 880.82 examples/s][A
+Map:  97%|█████████▋| 699/720 [00:00<00:00, 880.95 examples/s][AMap: 100%|██████████| 720/720 [00:00<00:00, 751.35 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 371 examples [00:00, 1594.36 examples/s][AGenerating train split: 749 examples [00:00, 2804.23 examples/s]
+
+Map:   0%|          | 0/749 [00:00<?, ? examples/s][A
+Map:  10%|▉         | 73/749 [00:00<00:00, 713.16 examples/s][A
+Map:  22%|██▏       | 163/749 [00:00<00:00, 816.92 examples/s][A
+Map:  34%|███▍      | 253/749 [00:00<00:00, 852.15 examples/s][A
+Map:  46%|████▌     | 341/749 [00:00<00:00, 858.69 examples/s][A
+Map:  57%|█████▋    | 430/749 [00:00<00:00, 868.42 examples/s][A
+Map:  69%|██████▉   | 519/749 [00:00<00:00, 873.73 examples/s][A
+Map:  81%|████████  | 608/749 [00:00<00:00, 875.69 examples/s][A
+Map:  93%|█████████▎| 699/749 [00:00<00:00, 885.46 examples/s][AMap: 100%|██████████| 749/749 [00:00<00:00, 754.20 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 377 examples [00:00, 2860.51 examples/s][AGenerating train split: 377 examples [00:00, 2846.95 examples/s]
+
+Map:   0%|          | 0/377 [00:00<?, ? examples/s][A
+Map:  24%|██▍       | 91/377 [00:00<00:00, 884.25 examples/s][A
+Map:  49%|████▉     | 185/377 [00:00<00:00, 911.16 examples/s][A
+Map:  74%|███████▎  | 278/377 [00:00<00:00, 915.95 examples/s][A
+Map: 100%|██████████| 377/377 [00:00<00:00, 695.01 examples/s][AMap: 100%|██████████| 377/377 [00:00<00:00, 752.91 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 404 examples [00:00, 3079.53 examples/s][AGenerating train split: 404 examples [00:00, 3066.79 examples/s]
+
+Map:   0%|          | 0/404 [00:00<?, ? examples/s][A
+Map:  23%|██▎       | 94/404 [00:00<00:00, 918.44 examples/s][A
+Map:  47%|████▋     | 189/404 [00:00<00:00, 931.44 examples/s][A
+Map:  70%|███████   | 284/404 [00:00<00:00, 937.40 examples/s][A
+Map: 100%|██████████| 404/404 [00:00<00:00, 700.08 examples/s][AMap: 100%|██████████| 404/404 [00:00<00:00, 756.84 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 383 examples [00:00, 1795.87 examples/s][AGenerating train split: 760 examples [00:00, 3043.24 examples/s]
+
+Map:   0%|          | 0/760 [00:00<?, ? examples/s][A
+Map:  11%|█         | 80/760 [00:00<00:00, 777.83 examples/s][A
+Map:  23%|██▎       | 172/760 [00:00<00:00, 852.04 examples/s][A
+Map:  35%|███▍      | 263/760 [00:00<00:00, 876.41 examples/s][A
+Map:  47%|████▋     | 354/760 [00:00<00:00, 885.73 examples/s][A
+Map:  59%|█████▊    | 446/760 [00:00<00:00, 892.31 examples/s][A
+Map:  71%|███████   | 537/760 [00:00<00:00, 895.37 examples/s][A
+Map:  88%|████████▊ | 671/760 [00:00<00:00, 888.53 examples/s][AMap: 100%|██████████| 760/760 [00:01<00:00, 725.77 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 314 examples [00:00, 1588.23 examples/s][AGenerating train split: 703 examples [00:00, 2957.74 examples/s]
+
+Map:   0%|          | 0/703 [00:00<?, ? examples/s][A
+Map:  11%|█         | 75/703 [00:00<00:00, 729.88 examples/s][A
+Map:  23%|██▎       | 165/703 [00:00<00:00, 823.12 examples/s][A
+Map:  41%|████      | 286/703 [00:00<00:00, 808.66 examples/s][A
+Map:  57%|█████▋    | 402/703 [00:00<00:00, 789.58 examples/s][A
+Map:  70%|██████▉   | 491/703 [00:00<00:00, 815.68 examples/s][A
+Map:  82%|████████▏ | 579/703 [00:00<00:00, 831.87 examples/s][A
+Map:  95%|█████████▌| 668/703 [00:00<00:00, 847.59 examples/s][AMap: 100%|██████████| 703/703 [00:00<00:00, 720.52 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 282 examples [00:00, 1570.06 examples/s][AGenerating train split: 635 examples [00:00, 2968.82 examples/s]
+
+Map:   0%|          | 0/635 [00:00<?, ? examples/s][A
+Map:  11%|█         | 68/635 [00:00<00:00, 663.17 examples/s][A
+Map:  25%|██▍       | 156/635 [00:00<00:00, 785.41 examples/s][A
+Map:  39%|███▉      | 247/635 [00:00<00:00, 834.63 examples/s][A
+Map:  58%|█████▊    | 371/635 [00:00<00:00, 828.28 examples/s][A
+Map:  78%|███████▊  | 494/635 [00:00<00:00, 822.96 examples/s][A
+Map:  92%|█████████▏| 584/635 [00:00<00:00, 841.41 examples/s][AMap: 100%|██████████| 635/635 [00:00<00:00, 720.47 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 330 examples [00:00, 1792.21 examples/s][AGenerating train split: 645 examples [00:00, 3054.97 examples/s]
+
+Map:   0%|          | 0/645 [00:00<?, ? examples/s][A
+Map:  15%|█▍        | 94/645 [00:00<00:00, 911.40 examples/s][A
+Map:  31%|███       | 199/645 [00:00<00:00, 761.78 examples/s][A
+Map:  44%|████▍     | 287/645 [00:00<00:00, 804.17 examples/s][A
+Map:  58%|█████▊    | 377/645 [00:00<00:00, 836.43 examples/s][A
+Map:  73%|███████▎  | 468/645 [00:00<00:00, 857.43 examples/s][A
+Map:  87%|████████▋ | 558/645 [00:00<00:00, 870.52 examples/s][AMap: 100%|██████████| 645/645 [00:00<00:00, 731.76 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 422 examples [00:00, 3553.18 examples/s][AGenerating train split: 422 examples [00:00, 3535.71 examples/s]
+
+Map:   0%|          | 0/422 [00:00<?, ? examples/s][A
+Map:  17%|█▋        | 73/422 [00:00<00:00, 709.12 examples/s][A
+Map:  39%|███▉      | 165/422 [00:00<00:00, 824.61 examples/s][A
+Map:  61%|██████    | 256/422 [00:00<00:00, 859.02 examples/s][A
+Map:  82%|████████▏ | 345/422 [00:00<00:00, 865.70 examples/s][AMap: 100%|██████████| 422/422 [00:00<00:00, 718.21 examples/s]
+Copy data and videos:  50%|█████     | 1/2 [00:57<00:57, 57.54s/it]
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 312 examples [00:00, 1838.41 examples/s][AGenerating train split: 669 examples [00:00, 3318.88 examples/s]
+
+Map:   0%|          | 0/669 [00:00<?, ? examples/s][A
+Map:  13%|█▎        | 89/669 [00:00<00:00, 867.86 examples/s][A
+Map:  28%|██▊       | 184/669 [00:00<00:00, 913.75 examples/s][A
+Map:  41%|████▏     | 277/669 [00:00<00:00, 876.98 examples/s][A
+Map:  55%|█████▍    | 365/669 [00:00<00:00, 874.09 examples/s][A
+Map:  68%|██████▊   | 455/669 [00:00<00:00, 876.78 examples/s][A
+Map:  81%|████████▏ | 544/669 [00:00<00:00, 877.06 examples/s][A
+Map:  94%|█████████▍| 632/669 [00:00<00:00, 876.17 examples/s][AMap: 100%|██████████| 669/669 [00:00<00:00, 754.51 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 291 examples [00:00, 1927.06 examples/s][AGenerating train split: 587 examples [00:00, 3297.90 examples/s]
+
+Map:   0%|          | 0/587 [00:00<?, ? examples/s][A
+Map:  13%|█▎        | 75/587 [00:00<00:00, 727.14 examples/s][A
+Map:  28%|██▊       | 164/587 [00:00<00:00, 815.01 examples/s][A
+Map:  43%|████▎     | 254/587 [00:00<00:00, 846.95 examples/s][A
+Map:  58%|█████▊    | 342/587 [00:00<00:00, 855.50 examples/s][A
+Map:  73%|███████▎  | 430/587 [00:00<00:00, 860.77 examples/s][A
+Map:  88%|████████▊ | 518/587 [00:00<00:00, 864.68 examples/s][AMap: 100%|██████████| 587/587 [00:00<00:00, 737.17 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 316 examples [00:00, 1659.21 examples/s][AGenerating train split: 615 examples [00:00, 2836.98 examples/s]
+
+Map:   0%|          | 0/615 [00:00<?, ? examples/s][A
+Map:  14%|█▍        | 87/615 [00:00<00:00, 849.41 examples/s][A
+Map:  30%|██▉       | 182/615 [00:00<00:00, 901.47 examples/s][A
+Map:  45%|████▍     | 274/615 [00:00<00:00, 905.20 examples/s][A
+Map:  63%|██████▎   | 385/615 [00:00<00:00, 818.31 examples/s][A
+Map:  82%|████████▏ | 506/615 [00:00<00:00, 811.03 examples/s][A
+Map:  97%|█████████▋| 594/615 [00:00<00:00, 828.62 examples/s][AMap: 100%|██████████| 615/615 [00:00<00:00, 724.20 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 419 examples [00:00, 3051.59 examples/s][AGenerating train split: 419 examples [00:00, 3037.09 examples/s]
+
+Map:   0%|          | 0/419 [00:00<?, ? examples/s][A
+Map:  18%|█▊        | 74/419 [00:00<00:00, 721.87 examples/s][A
+Map:  39%|███▉      | 165/419 [00:00<00:00, 824.18 examples/s][A
+Map:  60%|██████    | 253/419 [00:00<00:00, 845.64 examples/s][A
+Map:  81%|████████▏ | 341/419 [00:00<00:00, 856.27 examples/s][AMap: 100%|██████████| 419/419 [00:00<00:00, 706.87 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 384 examples [00:00, 3099.88 examples/s][AGenerating train split: 384 examples [00:00, 3085.99 examples/s]
+
+Map:   0%|          | 0/384 [00:00<?, ? examples/s][A
+Map:  21%|██        | 80/384 [00:00<00:00, 783.42 examples/s][A
+Map:  45%|████▍     | 172/384 [00:00<00:00, 856.40 examples/s][A
+Map:  68%|██████▊   | 262/384 [00:00<00:00, 872.10 examples/s][A
+Map: 100%|██████████| 384/384 [00:00<00:00, 655.83 examples/s][AMap: 100%|██████████| 384/384 [00:00<00:00, 700.49 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 413 examples [00:00, 2808.38 examples/s][AGenerating train split: 413 examples [00:00, 2797.72 examples/s]
+
+Map:   0%|          | 0/413 [00:00<?, ? examples/s][A
+Map:  19%|█▊        | 77/413 [00:00<00:00, 746.55 examples/s][A
+Map:  40%|████      | 167/413 [00:00<00:00, 831.44 examples/s][A
+Map:  62%|██████▏   | 255/413 [00:00<00:00, 852.09 examples/s][A
+Map:  83%|████████▎ | 344/413 [00:00<00:00, 862.97 examples/s][AMap: 100%|██████████| 413/413 [00:00<00:00, 710.22 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 404 examples [00:00, 2853.01 examples/s][AGenerating train split: 404 examples [00:00, 2841.75 examples/s]
+
+Map:   0%|          | 0/404 [00:00<?, ? examples/s][A
+Map:  17%|█▋        | 68/404 [00:00<00:00, 663.69 examples/s][A
+Map:  37%|███▋      | 151/404 [00:00<00:00, 757.61 examples/s][A
+Map:  57%|█████▋    | 229/404 [00:00<00:00, 766.56 examples/s][A
+Map:  76%|███████▋  | 309/404 [00:00<00:00, 772.17 examples/s][A
+Map:  99%|█████████▉| 399/404 [00:00<00:00, 815.58 examples/s][AMap: 100%|██████████| 404/404 [00:00<00:00, 663.02 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 429 examples [00:00, 3429.51 examples/s][AGenerating train split: 429 examples [00:00, 3413.24 examples/s]
+
+Map:   0%|          | 0/429 [00:00<?, ? examples/s][A
+Map:  21%|██        | 90/429 [00:00<00:00, 876.23 examples/s][A
+Map:  42%|████▏     | 182/429 [00:00<00:00, 896.74 examples/s][A
+Map:  64%|██████▍   | 276/429 [00:00<00:00, 914.95 examples/s][A
+Map:  96%|█████████▌| 411/429 [00:00<00:00, 900.08 examples/s][AMap: 100%|██████████| 429/429 [00:00<00:00, 732.40 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 396 examples [00:00, 1851.22 examples/s][AGenerating train split: 701 examples [00:00, 2871.25 examples/s]
+
+Map:   0%|          | 0/701 [00:00<?, ? examples/s][A
+Map:  10%|█         | 71/701 [00:00<00:00, 697.53 examples/s][A
+Map:  23%|██▎       | 161/701 [00:00<00:00, 811.05 examples/s][A
+Map:  36%|███▌      | 251/701 [00:00<00:00, 846.31 examples/s][A
+Map:  49%|████▊     | 341/701 [00:00<00:00, 863.56 examples/s][A
+Map:  62%|██████▏   | 433/701 [00:00<00:00, 878.64 examples/s][A
+Map:  75%|███████▍  | 525/701 [00:00<00:00, 891.56 examples/s][A
+Map:  88%|████████▊ | 619/701 [00:00<00:00, 901.86 examples/s][AMap: 100%|██████████| 701/701 [00:00<00:00, 712.36 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 361 examples [00:00, 3162.74 examples/s][AGenerating train split: 361 examples [00:00, 3142.06 examples/s]
+
+Map:   0%|          | 0/361 [00:00<?, ? examples/s][A
+Map:  26%|██▌       | 94/361 [00:00<00:00, 918.25 examples/s][A
+Map:  63%|██████▎   | 229/361 [00:00<00:00, 898.00 examples/s][A
+Map:  98%|█████████▊| 354/361 [00:00<00:00, 860.74 examples/s][AMap: 100%|██████████| 361/361 [00:00<00:00, 727.53 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 445 examples [00:00, 3003.17 examples/s][AGenerating train split: 445 examples [00:00, 2990.75 examples/s]
+
+Map:   0%|          | 0/445 [00:00<?, ? examples/s][A
+Map:  19%|█▉        | 86/445 [00:00<00:00, 845.80 examples/s][A
+Map:  40%|███▉      | 176/445 [00:00<00:00, 873.70 examples/s][A
+Map:  63%|██████▎   | 282/445 [00:00<00:00, 774.52 examples/s][A
+Map:  82%|████████▏ | 363/445 [00:00<00:00, 781.08 examples/s][A
+Map: 100%|██████████| 445/445 [00:00<00:00, 615.56 examples/s][AMap: 100%|██████████| 445/445 [00:00<00:00, 682.09 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 366 examples [00:00, 1947.70 examples/s][AGenerating train split: 702 examples [00:00, 3248.78 examples/s]
+
+Map:   0%|          | 0/702 [00:00<?, ? examples/s][A
+Map:  11%|█         | 76/702 [00:00<00:00, 743.76 examples/s][A
+Map:  24%|██▎       | 165/702 [00:00<00:00, 823.81 examples/s][A
+Map:  36%|███▌      | 253/702 [00:00<00:00, 843.26 examples/s][A
+Map:  49%|████▊     | 342/702 [00:00<00:00, 858.31 examples/s][A
+Map:  62%|██████▏   | 432/702 [00:00<00:00, 870.15 examples/s][A
+Map:  75%|███████▍  | 523/702 [00:00<00:00, 877.57 examples/s][A
+Map:  87%|████████▋ | 614/702 [00:00<00:00, 883.58 examples/s][AMap: 100%|██████████| 702/702 [00:00<00:00, 705.03 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 314 examples [00:00, 1960.87 examples/s][AGenerating train split: 617 examples [00:00, 3281.43 examples/s]
+
+Map:   0%|          | 0/617 [00:00<?, ? examples/s][A
+Map:  12%|█▏        | 76/617 [00:00<00:00, 743.08 examples/s][A
+Map:  27%|██▋       | 167/617 [00:00<00:00, 833.83 examples/s][A
+Map:  42%|████▏     | 258/617 [00:00<00:00, 861.34 examples/s][A
+Map:  56%|█████▌    | 347/617 [00:00<00:00, 870.16 examples/s][A
+Map:  71%|███████▏  | 440/617 [00:00<00:00, 886.62 examples/s][A
+Map:  86%|████████▌ | 532/617 [00:00<00:00, 894.27 examples/s][AMap: 100%|██████████| 617/617 [00:00<00:00, 761.29 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 342 examples [00:00, 2249.25 examples/s][AGenerating train split: 342 examples [00:00, 2239.32 examples/s]
+
+Map:   0%|          | 0/342 [00:00<?, ? examples/s][A
+Map:  26%|██▌       | 88/342 [00:00<00:00, 860.83 examples/s][A
+Map:  52%|█████▏    | 179/342 [00:00<00:00, 880.67 examples/s][A
+Map:  79%|███████▉  | 270/342 [00:00<00:00, 887.64 examples/s][AMap: 100%|██████████| 342/342 [00:00<00:00, 770.95 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 430 examples [00:00, 2485.03 examples/s][AGenerating train split: 430 examples [00:00, 2475.77 examples/s]
+
+Map:   0%|          | 0/430 [00:00<?, ? examples/s][A
+Map:  21%|██        | 89/430 [00:00<00:00, 868.24 examples/s][A
+Map:  42%|████▏     | 180/430 [00:00<00:00, 889.05 examples/s][A
+Map:  63%|██████▎   | 271/430 [00:00<00:00, 890.79 examples/s][A
+Map:  91%|█████████▏| 393/430 [00:00<00:00, 848.59 examples/s][AMap: 100%|██████████| 430/430 [00:00<00:00, 700.66 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 349 examples [00:00, 2083.31 examples/s][AGenerating train split: 700 examples [00:00, 3538.97 examples/s]
+
+Map:   0%|          | 0/700 [00:00<?, ? examples/s][A
+Map:  11%|█         | 77/700 [00:00<00:00, 743.99 examples/s][A
+Map:  24%|██▍       | 167/700 [00:00<00:00, 830.58 examples/s][A
+Map:  37%|███▋      | 257/700 [00:00<00:00, 859.04 examples/s][A
+Map:  49%|████▉     | 345/700 [00:00<00:00, 863.27 examples/s][A
+Map:  62%|██████▏   | 436/700 [00:00<00:00, 874.62 examples/s][A
+Map:  75%|███████▍  | 524/700 [00:00<00:00, 875.75 examples/s][A
+Map:  88%|████████▊ | 613/700 [00:00<00:00, 876.91 examples/s][AMap: 100%|██████████| 700/700 [00:00<00:00, 703.92 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 346 examples [00:00, 1607.73 examples/s][AGenerating train split: 678 examples [00:00, 2752.67 examples/s]
+
+Map:   0%|          | 0/678 [00:00<?, ? examples/s][A
+Map:  12%|█▏        | 78/678 [00:00<00:00, 767.39 examples/s][A
+Map:  26%|██▌       | 177/678 [00:00<00:00, 686.41 examples/s][A
+Map:  39%|███▉      | 263/678 [00:00<00:00, 752.63 examples/s][A
+Map:  52%|█████▏    | 351/678 [00:00<00:00, 795.15 examples/s][A
+Map:  65%|██████▍   | 438/678 [00:00<00:00, 818.68 examples/s][A
+Map:  77%|███████▋  | 525/678 [00:00<00:00, 832.94 examples/s][A
+Map:  91%|█████████ | 614/678 [00:00<00:00, 849.17 examples/s][AMap: 100%|██████████| 678/678 [00:00<00:00, 711.37 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 404 examples [00:00, 1634.02 examples/s][AGenerating train split: 754 examples [00:00, 2664.79 examples/s]
+
+Map:   0%|          | 0/754 [00:00<?, ? examples/s][A
+Map:   9%|▉         | 66/754 [00:00<00:01, 647.87 examples/s][A
+Map:  20%|█▉        | 148/754 [00:00<00:00, 742.72 examples/s][A
+Map:  31%|███       | 234/754 [00:00<00:00, 791.57 examples/s][A
+Map:  43%|████▎     | 321/754 [00:00<00:00, 818.82 examples/s][A
+Map:  54%|█████▍    | 409/754 [00:00<00:00, 839.40 examples/s][A
+Map:  66%|██████▌   | 499/754 [00:00<00:00, 857.56 examples/s][A
+Map:  78%|███████▊  | 588/754 [00:00<00:00, 865.40 examples/s][A
+Map:  90%|█████████ | 681/754 [00:00<00:00, 881.55 examples/s][AMap: 100%|██████████| 754/754 [00:01<00:00, 735.74 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 375 examples [00:00, 2034.36 examples/s][AGenerating train split: 683 examples [00:00, 3210.73 examples/s]
+
+Map:   0%|          | 0/683 [00:00<?, ? examples/s][A
+Map:   9%|▉         | 63/683 [00:00<00:01, 617.28 examples/s][A
+Map:  21%|██        | 142/683 [00:00<00:00, 710.67 examples/s][A
+Map:  33%|███▎      | 225/683 [00:00<00:00, 757.24 examples/s][A
+Map:  46%|████▌     | 313/683 [00:00<00:00, 799.26 examples/s][A
+Map:  59%|█████▊    | 401/683 [00:00<00:00, 823.51 examples/s][A
+Map:  72%|███████▏  | 489/683 [00:00<00:00, 841.19 examples/s][A
+Map:  84%|████████▍ | 577/683 [00:00<00:00, 849.51 examples/s][A
+Map:  98%|█████████▊| 667/683 [00:00<00:00, 861.48 examples/s][AMap: 100%|██████████| 683/683 [00:01<00:00, 668.94 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 404 examples [00:00, 1452.20 examples/s][AGenerating train split: 701 examples [00:00, 2300.31 examples/s]
+
+Map:   0%|          | 0/701 [00:00<?, ? examples/s][A
+Map:  10%|█         | 71/701 [00:00<00:00, 691.86 examples/s][A
+Map:  23%|██▎       | 163/701 [00:00<00:00, 822.85 examples/s][A
+Map:  36%|███▌      | 252/701 [00:00<00:00, 848.86 examples/s][A
+Map:  49%|████▊     | 341/701 [00:00<00:00, 861.64 examples/s][A
+Map:  67%|██████▋   | 472/701 [00:00<00:00, 860.29 examples/s][A
+Map:  80%|███████▉  | 559/701 [00:00<00:00, 862.76 examples/s][A
+Map:  93%|█████████▎| 650/701 [00:00<00:00, 873.40 examples/s][AMap: 100%|██████████| 701/701 [00:01<00:00, 663.79 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 293 examples [00:00, 1580.45 examples/s][AGenerating train split: 590 examples [00:00, 2760.73 examples/s]
+
+Map:   0%|          | 0/590 [00:00<?, ? examples/s][A
+Map:  12%|█▏        | 71/590 [00:00<00:00, 691.24 examples/s][A
+Map:  27%|██▋       | 160/590 [00:00<00:00, 803.32 examples/s][A
+Map:  43%|████▎     | 251/590 [00:00<00:00, 848.00 examples/s][A
+Map:  58%|█████▊    | 341/590 [00:00<00:00, 866.86 examples/s][A
+Map:  73%|███████▎  | 429/590 [00:00<00:00, 869.20 examples/s][A
+Map:  88%|████████▊ | 519/590 [00:00<00:00, 875.26 examples/s][AMap: 100%|██████████| 590/590 [00:00<00:00, 688.86 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 385 examples [00:00, 1544.88 examples/s][AGenerating train split: 693 examples [00:00, 2510.76 examples/s]
+
+Map:   0%|          | 0/693 [00:00<?, ? examples/s][A
+Map:  11%|█         | 76/693 [00:00<00:00, 738.21 examples/s][A
+Map:  24%|██▍       | 165/693 [00:00<00:00, 822.06 examples/s][A
+Map:  37%|███▋      | 257/693 [00:00<00:00, 860.82 examples/s][A
+Map:  50%|████▉     | 344/693 [00:00<00:00, 862.61 examples/s][A
+Map:  62%|██████▏   | 433/693 [00:00<00:00, 867.56 examples/s][A
+Map:  75%|███████▌  | 522/693 [00:00<00:00, 871.82 examples/s][A
+Map:  88%|████████▊ | 611/693 [00:00<00:00, 876.10 examples/s][AMap: 100%|██████████| 693/693 [00:00<00:00, 721.27 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 339 examples [00:00, 1872.97 examples/s][AGenerating train split: 648 examples [00:00, 3021.22 examples/s]
+
+Map:   0%|          | 0/648 [00:00<?, ? examples/s][A
+Map:  12%|█▏        | 78/648 [00:00<00:00, 757.69 examples/s][A
+Map:  26%|██▌       | 168/648 [00:00<00:00, 836.91 examples/s][A
+Map:  40%|███▉      | 259/648 [00:00<00:00, 866.40 examples/s][A
+Map:  59%|█████▉    | 381/648 [00:00<00:00, 834.19 examples/s][A
+Map:  78%|███████▊  | 503/648 [00:00<00:00, 823.36 examples/s][A
+Map:  97%|█████████▋| 627/648 [00:00<00:00, 822.15 examples/s][AMap: 100%|██████████| 648/648 [00:00<00:00, 702.03 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 349 examples [00:00, 1805.17 examples/s][AGenerating train split: 659 examples [00:00, 2976.16 examples/s]
+
+Map:   0%|          | 0/659 [00:00<?, ? examples/s][A
+Map:  11%|█         | 74/659 [00:00<00:00, 725.74 examples/s][A
+Map:  25%|██▍       | 163/659 [00:00<00:00, 814.51 examples/s][A
+Map:  38%|███▊      | 248/659 [00:00<00:00, 827.17 examples/s][A
+Map:  50%|█████     | 332/659 [00:00<00:00, 829.29 examples/s][A
+Map:  63%|██████▎   | 416/659 [00:00<00:00, 831.78 examples/s][A
+Map:  76%|███████▌  | 501/659 [00:00<00:00, 834.06 examples/s][A
+Map:  89%|████████▉ | 585/659 [00:00<00:00, 834.30 examples/s][AMap: 100%|██████████| 659/659 [00:01<00:00, 636.14 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 365 examples [00:00, 2105.76 examples/s][AGenerating train split: 682 examples [00:00, 3357.74 examples/s]
+
+Map:   0%|          | 0/682 [00:00<?, ? examples/s][A
+Map:  10%|▉         | 67/682 [00:00<00:00, 652.06 examples/s][A
+Map:  22%|██▏       | 147/682 [00:00<00:00, 735.32 examples/s][A
+Map:  33%|███▎      | 228/682 [00:00<00:00, 765.59 examples/s][A
+Map:  45%|████▌     | 309/682 [00:00<00:00, 777.81 examples/s][A
+Map:  57%|█████▋    | 387/682 [00:00<00:00, 775.43 examples/s][A
+Map:  68%|██████▊   | 465/682 [00:00<00:00, 772.11 examples/s][A
+Map:  80%|███████▉  | 544/682 [00:00<00:00, 775.85 examples/s][A
+Map:  91%|█████████ | 622/682 [00:00<00:00, 775.21 examples/s][AMap: 100%|██████████| 682/682 [00:01<00:00, 607.03 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 365 examples [00:00, 1721.86 examples/s][AGenerating train split: 700 examples [00:00, 2844.57 examples/s]
+
+Map:   0%|          | 0/700 [00:00<?, ? examples/s][A
+Map:  10%|▉         | 68/700 [00:00<00:00, 663.43 examples/s][A
+Map:  23%|██▎       | 159/700 [00:00<00:00, 800.68 examples/s][A
+Map:  35%|███▌      | 247/700 [00:00<00:00, 828.67 examples/s][A
+Map:  48%|████▊     | 335/700 [00:00<00:00, 841.97 examples/s][A
+Map:  60%|██████    | 423/700 [00:00<00:00, 853.40 examples/s][A
+Map:  73%|███████▎  | 510/700 [00:00<00:00, 856.58 examples/s][A
+Map:  86%|████████▌ | 599/700 [00:00<00:00, 863.71 examples/s][A
+Map: 100%|██████████| 700/700 [00:01<00:00, 480.38 examples/s][AMap: 100%|██████████| 700/700 [00:01<00:00, 634.46 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 371 examples [00:00, 1003.93 examples/s][AGenerating train split: 710 examples [00:00, 1769.86 examples/s]
+
+Map:   0%|          | 0/710 [00:00<?, ? examples/s][A
+Map:  10%|█         | 72/710 [00:00<00:00, 699.42 examples/s][A
+Map:  22%|██▏       | 159/710 [00:00<00:00, 792.22 examples/s][A
+Map:  34%|███▍      | 241/710 [00:00<00:00, 802.54 examples/s][A
+Map:  51%|█████     | 361/710 [00:00<00:00, 798.25 examples/s][A
+Map:  63%|██████▎   | 445/710 [00:00<00:00, 810.55 examples/s][A
+Map:  75%|███████▌  | 534/710 [00:00<00:00, 831.41 examples/s][A
+Map:  87%|████████▋ | 620/710 [00:00<00:00, 839.44 examples/s][A
+Map:  99%|█████████▉| 706/710 [00:00<00:00, 842.18 examples/s][AMap: 100%|██████████| 710/710 [00:00<00:00, 718.11 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 399 examples [00:00, 3306.74 examples/s][AGenerating train split: 399 examples [00:00, 3291.84 examples/s]
+
+Map:   0%|          | 0/399 [00:00<?, ? examples/s][A
+Map:  22%|██▏       | 88/399 [00:00<00:00, 856.13 examples/s][A
+Map:  49%|████▉     | 196/399 [00:00<00:00, 759.37 examples/s][A
+Map:  69%|██████▉   | 275/399 [00:00<00:00, 765.07 examples/s][A
+Map:  90%|█████████ | 361/399 [00:00<00:00, 795.05 examples/s][AMap: 100%|██████████| 399/399 [00:00<00:00, 677.15 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 384 examples [00:00, 1678.62 examples/s][AGenerating train split: 716 examples [00:00, 2669.36 examples/s]
+
+Map:   0%|          | 0/716 [00:00<?, ? examples/s][A
+Map:   9%|▊         | 62/716 [00:00<00:01, 606.72 examples/s][A
+Map:  20%|█▉        | 142/716 [00:00<00:00, 713.27 examples/s][A
+Map:  32%|███▏      | 226/716 [00:00<00:00, 766.33 examples/s][A
+Map:  43%|████▎     | 311/716 [00:00<00:00, 796.48 examples/s][A
+Map:  55%|█████▍    | 391/716 [00:00<00:00, 795.93 examples/s][A
+Map:  66%|██████▌   | 471/716 [00:00<00:00, 796.03 examples/s][A
+Map:  77%|███████▋  | 552/716 [00:00<00:00, 797.73 examples/s][A
+Map:  89%|████████▊ | 634/716 [00:00<00:00, 801.72 examples/s][A
+Map: 100%|██████████| 716/716 [00:01<00:00, 548.54 examples/s][AMap: 100%|██████████| 716/716 [00:01<00:00, 666.36 examples/s]
+
+Generating train split: 0 examples [00:00, ? examples/s][A
+Generating train split: 369 examples [00:00, 1891.90 examples/s][AGenerating train split: 664 examples [00:00, 2960.86 examples/s]
+
+Map:   0%|          | 0/664 [00:00<?, ? examples/s][A
+Map:  10%|▉         | 66/664 [00:00<00:00, 642.89 examples/s][A
+Map:  23%|██▎       | 150/664 [00:00<00:00, 750.14 examples/s][A
+Map:  35%|███▌      | 234/664 [00:00<00:00, 786.73 examples/s][A
+Map:  48%|████▊     | 316/664 [00:00<00:00, 798.06 examples/s][A
+Map:  60%|██████    | 401/664 [00:00<00:00, 809.86 examples/s][A
+Map:  79%|███████▊  | 522/664 [00:00<00:00, 803.18 examples/s][A
+Map:  91%|█████████ | 603/664 [00:00<00:00, 802.08 examples/s][AMap: 100%|██████████| 664/664 [00:01<00:00, 661.41 examples/s]
+Copy data and videos: 100%|██████████| 2/2 [01:55<00:00, 57.75s/it]Copy data and videos: 100%|██████████| 2/2 [01:55<00:00, 57.72s/it]
+MERGED_DATASET_READY {"robot": "piper_x", "output": "/home/amax/lerobot-mujoco-tutorial/demo_data_piper_x_100ep", "total_episodes": 100, "total_frames": 34908, "fps": 20, "sources": [{"root": "/home/amax/lerobot-mujoco-tutorial/demo_data_piper_x_run01", "episodes": 50, "frames": 17413, "merged_episode_start": 0, "merged_frame_start": 0}, {"root": "/home/amax/lerobot-mujoco-tutorial/demo_data_piper_x_run02", "episodes": 50, "frames": 17495, "merged_episode_start": 50, "merged_frame_start": 17413}], "exact_frame_comparisons": 6, "source_metadata_unchanged": true}
