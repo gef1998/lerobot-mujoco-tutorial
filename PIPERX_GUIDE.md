@@ -320,3 +320,24 @@ MUJOCO_GL=egl CUDA_VISIBLE_DEVICES=2 python tutorial_cli.py rollout --robot pipe
 
 也可在 SSH 中增加 --headless。换 1002、1003 等 seed 检查不同布局。
 `ckpt/act_100ep_pipeline_check_20261120` 仅为 3 步运行检查，不用于任务效果评估。
+
+
+## ACT 数据加载性能修复（2026-11-20）
+
+本机 LeRobot 源码 /data/amax/lerobot_ws/lerobot/src/lerobot/datasets/dataset_reader.py
+的 DatasetReader._query_hf_dataset 已修复。索引动作序列前先 select_columns([key])，
+避免 Hugging Face Column 取未来 10 步动作时，连带解码 10 帧×2 路不需要的图像。
+每个训练样本的图像解码由 22 张恢复为当前输入需要的 2 张；数据和模型参数未改变。
+
+新 Python 训练进程自动生效，无需新增参数。正在运行的旧进程保留已加载代码，不能自动热更新；
+当前简化训练入口不支持断点续训，结束或重启任务的选择应考虑已有训练进度。
+新训练请选择尚不存在的新输出目录，例如 ckpt/act_piper_x_100ep_run02，避免与已有任务共用输出路径。
+
+验证：19 项读取/数据集回归通过；100 段首尾共 200 样本的所有字段与原实现逐项完全一致，
+包括两路图像、动作、状态和 action_is_pad。单样本读取均值 74.86→12.64 ms。
+独立 GPU 0 上，相同 batch=16/workers=4/chunk=10、4 步预热后统计 20 步：
+数据等待 177.05→8.10 ms/步，整步 271.16→99.28 ms，吞吐 3.69→10.07 步/秒（约 2.73 倍）。
+短测试不等同于长训练耗时或固定 GPU 占用率保证。
+
+日志和复现脚本位于 diagnostics/act_reader_fix_20261120/。
+修复前后源码及回归副本：/home/amax/piperx_backups/act_reader_projection_20261120_173455。

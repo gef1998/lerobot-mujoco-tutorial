@@ -1,0 +1,53 @@
+[
+  {
+    "label": "seed1001_replan1",
+    "seed": 1001,
+    "layout_index": null,
+    "min_tcp_z": 0.970347675037069,
+    "final_tcp": [
+      0.2713354724155371,
+      0.019336388448046513,
+      1.013668888991448
+    ],
+    "min_xy_error": 0.15956269339445284,
+    "gripper_min": -0.016490429639816284,
+    "gripper_max": 0.0010707378387451172,
+    "gripper_final": -0.014601081609725952,
+    "max_apple_lift": 2.5658385525151317e-06,
+    "stable_success_frames": 0
+  },
+  {
+    "label": "seed1001_friction005",
+    "seed": 1001,
+    "layout_index": null,
+    "min_tcp_z": 0.9704951736117347,
+    "final_tcp": [
+      0.39068618891882545,
+      0.005845562954042101,
+      1.0193459823783317
+    ],
+    "min_xy_error": 0.05858608648675993,
+    "gripper_min": -0.01984316110610962,
+    "gripper_max": 0.9021967649459839,
+    "gripper_final": 0.04720038175582886,
+    "max_apple_lift": 2.5658385525151317e-06,
+    "stable_success_frames": 0
+  },
+  {
+    "label": "seed1001_lookahead4",
+    "seed": 1001,
+    "layout_index": null,
+    "min_tcp_z": 0.9710579765106901,
+    "final_tcp": [
+      0.3815502620513205,
+      0.021392986660523125,
+      1.0164161285785767
+    ],
+    "min_xy_error": 0.12722940975231506,
+    "gripper_min": -0.01822933554649353,
+    "gripper_max": 0.05216032266616821,
+    "gripper_final": 0.003144592046737671,
+    "max_apple_lift": 2.5658385525151317e-06,
+    "stable_success_frames": 0
+  }
+]

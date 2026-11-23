@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-11-23T10:16:16.580472",
+  "checkpoint": "/data/amax/lerobot_ws/pi0_piper_x_20261121/train_run01/checkpoints/last/pretrained_model",
+  "training_steps": 30000,
+  "seed": 42,
+  "headless": true,
+  "result": {
+    "robot": "piper_x",
+    "policy_type": "pi0",
+    "task": "Put the apple on the plate",
+    "steps_executed": 600,
+    "success": true
+  },
+  "full_weight_load_confirmed": true,
+  "tutorial_source_sha256": "c484c6d304481dd94ec0a7eddd36a233369888048a4fe1524157ee60d2a370fa",
+  "note": "One layout was tested; no aggregate success rate was measured."
+}

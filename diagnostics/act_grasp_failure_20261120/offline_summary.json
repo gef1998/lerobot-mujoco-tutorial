@@ -1,0 +1,24 @@
+{
+  "replay": {
+    "max_apple_lift_m": 0.06525748456385205,
+    "stable_success_frames": 10,
+    "mean_tcp_replay_error_mm": 0.01568673522310513,
+    "last_tcp_replay_error_mm": 0.021492356609087437
+  },
+  "offline": {
+    "samples": 300,
+    "close_transitions": 100,
+    "joint_mae_rad": [
+      0.018394557498395442,
+      0.014460578759511311,
+      0.016373507380485534,
+      0.014584886431694031,
+      0.00016332456771661795,
+      0.019988861739014586
+    ],
+    "gripper_mae": 0.19312224358320237,
+    "gripper_accuracy_at_half": 0.8566666666666667,
+    "true_closed_predicted_gripper_mean": 0.7553658111393452,
+    "true_open_predicted_gripper_mean": -0.018000174760818482
+  }
+}

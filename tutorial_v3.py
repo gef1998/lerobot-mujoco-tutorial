@@ -440,7 +440,25 @@ def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200, 
         from lerobot.policies.smolvla.modeling_smolvla import SmolVLAPolicy as cls
     else:
         raise ValueError(policy_type)
-    model = cls.from_pretrained(str(checkpoint)).to(device).eval()
+    saved_type = json.loads((Path(checkpoint) / 'config.json').read_text())['type']
+    if saved_type != policy_type:
+        raise ValueError(f'Checkpoint policy type is {saved_type!r}; use --policy-type {saved_type}')
+    print(f'Loading {policy_type} checkpoint: {checkpoint}', flush=True)
+    if policy_type == 'pi0':
+        # This LeRobot version can return a randomly initialized PI0 model when
+        # loading fails. Require its strict loading confirmation before rollout.
+        from contextlib import redirect_stdout
+        from io import StringIO
+        messages = StringIO()
+        try:
+            with redirect_stdout(messages):
+                model = cls.from_pretrained(str(checkpoint), strict=True).to(device).eval()
+        finally:
+            print(messages.getvalue(), end='', flush=True)
+        if 'All keys loaded successfully!' not in messages.getvalue():
+            raise RuntimeError('PI0 weights did not load completely; refusing to run.')
+    else:
+        model = cls.from_pretrained(str(checkpoint)).to(device).eval()
     model.config.device = device
     pre, post = make_pre_post_processors(model.config, pretrained_path=str(checkpoint),
         preprocessor_overrides={'device_processor': {'device': device}})
@@ -453,6 +471,8 @@ def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200, 
     env = make_env(language, action_type='joint_angle', robot=robot, seed=seed)
     try:
         model.reset()
+        task = env.instruction if language else getattr(env, 'TASK_DESCRIPTION', TASK)
+        print(f'Rollout task: {task}', flush=True)
         period = 1.0 / fps
         executed, successes = 0, 0
         next_tick = time.perf_counter()
@@ -462,7 +482,7 @@ def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200, 
             agent, wrist = env.grab_image()
             state = env.get_joint_state()[:6] if language else env.get_ee_pose()
             frame = {'observation.state': torch.as_tensor(state, dtype=torch.float32).unsqueeze(0),
-                     'task': [env.instruction if language else TASK]}
+                     'task': [task]}
             cameras = {'agent': agent, 'wrist': wrist}
             for k in image_keys:
                 rgb = cameras[roles[k]]
@@ -484,4 +504,4 @@ def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200, 
     finally:
         env.env.close_viewer()
 
-    return {'robot': robot, 'steps_executed': executed, 'success': successes >= 10}
+    return {'robot': robot, 'policy_type': policy_type, 'task': task, 'steps_executed': executed, 'success': successes >= 10}
