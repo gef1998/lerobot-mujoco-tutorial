@@ -21,3 +21,5 @@ core.*
 demo_data_piper_x*/
 demo_data_omy*/
 verification_runs/
+
+diagnostics

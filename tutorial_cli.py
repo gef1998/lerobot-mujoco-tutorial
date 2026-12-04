@@ -30,7 +30,10 @@ def main():
     d.add_argument('--language', action='store_true')
     d.add_argument('--steps', type=int, default=200)
     d.add_argument('--device', default='cuda')
-    d.add_argument('--policy-type', choices=['act', 'pi0', 'smolvla'], default='act')
+    d.add_argument('--policy-type', choices=['act', 'pi0', 'smolvla', 'openpi'], default='act')
+    d.add_argument('--openpi-port', type=int, default=8000)
+    d.add_argument('--openpi-execute-steps', type=int,
+                   help='OpenPI actions to execute before requesting a new chunk (1 to 50, default: 10).')
     for parser in (c, r, t, d):
         parser.add_argument('--robot', choices=['omy', 'piper_x'],
                             help='Inference commands infer the robot from --root metadata; collect defaults to piper_x.')
@@ -41,6 +44,8 @@ def main():
             parser.add_argument('--headless', action='store_true', help='EGL rendering without a desktop or keyboard.')
     a = vars(p.parse_args())
     command = a.pop('command')
+    if command == 'rollout' and a['openpi_execute_steps'] is not None and a['policy_type'] != 'openpi':
+        d.error('--openpi-execute-steps requires --policy-type openpi')
     if a.pop('headless', False):
         os.environ['MUJOCO_GL'] = 'egl'
         os.environ['MUJOCO_HEADLESS'] = '1'

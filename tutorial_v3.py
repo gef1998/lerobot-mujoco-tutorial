@@ -426,12 +426,7 @@ def train_act(root='demo_data_example_v3', output='ckpt/act_v3', steps=3000, bat
     return report
 
 
-def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200, device='cuda', policy_type='act', robot=None, seed=0):
-    robot = dataset_robot(root, robot, language)
-    validate_checkpoint(checkpoint, robot, language)
-    if steps < 1:
-        raise ValueError('steps must be positive')
-    fps = json.loads((Path(root) / 'meta/info.json').read_text())['fps']
+def _lerobot_rollout_policy(checkpoint, policy_type, device, robot):
     if policy_type == 'act':
         cls = ACTPolicy
     elif policy_type == 'pi0':
@@ -468,33 +463,76 @@ def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200, 
         raise ValueError('Policy action must have shape (7,)')
     if tuple(model.config.input_features['observation.state'].shape) != (6,):
         raise ValueError('Policy observation.state must have shape (6,)')
+    def select_action(agent, wrist, state, task):
+        frame = {'observation.state': torch.as_tensor(state, dtype=torch.float32).unsqueeze(0), 'task': [task]}
+        cameras = {'agent': agent, 'wrist': wrist}
+        for key in image_keys:
+            frame[key] = torch.from_numpy(cameras[roles[key]]).permute(2, 0, 1).float().div(255).unsqueeze(0)
+        with torch.inference_mode():
+            return post(model.select_action(pre(frame)))[0].cpu().numpy()
+
+    return select_action, model.reset
+
+
+def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200,
+            device='cuda', policy_type='act', robot=None, seed=0, openpi_port=8000,
+            openpi_execute_steps=None):
+    from contextlib import nullcontext
+
+    robot = dataset_robot(root, robot, language)
+    if steps < 1:
+        raise ValueError('steps must be positive')
+    fps = json.loads((Path(root) / 'meta/info.json').read_text())['fps']
+    if policy_type == 'openpi':
+        if robot != 'piper_x' or language:
+            raise ValueError('The current OpenPI configuration is for the PiperX apple task.')
+        from openpi_rollout import ACTION_HORIZON, DEFAULT_EXECUTE_STEPS, piperx_openpi_policy
+
+        execute_steps = DEFAULT_EXECUTE_STEPS if openpi_execute_steps is None else openpi_execute_steps
+        print(f'OpenPI rollout: execute {execute_steps} of {ACTION_HORIZON} predicted steps per request.', flush=True)
+        policy = piperx_openpi_policy(checkpoint, integration_contract(robot), openpi_port, execute_steps)
+    else:
+        validate_checkpoint(checkpoint, robot, language)
+        select_action, reset = _lerobot_rollout_policy(checkpoint, policy_type, device, robot)
+        reset()
+        policy = nullcontext(select_action)
+    with policy as select_action:
+        result = _run_rollout(select_action, policy_type, robot, language, fps, steps, seed)
+    if policy_type == 'openpi':
+        result['openpi_execute_steps'] = execute_steps
+    return result
+
+
+def _run_rollout(select_action, policy_type, robot, language, fps, steps, seed):
     env = make_env(language, action_type='joint_angle', robot=robot, seed=seed)
     try:
-        model.reset()
         task = env.instruction if language else getattr(env, 'TASK_DESCRIPTION', TASK)
         print(f'Rollout task: {task}', flush=True)
         period = 1.0 / fps
         executed, successes = 0, 0
+        placed = False
+        select_times = []
+        apple_id = env.env.model.body(env.OBJECT_BODY).id if robot == 'piper_x' else None
+        initial_apple_z = float(env.env.data.xipos[apple_id, 2]) if apple_id is not None else None
+        max_apple_lift = 0.0
         next_tick = time.perf_counter()
         for _ in range(steps):
             if not env.env.is_viewer_alive():
                 break
             agent, wrist = env.grab_image()
             state = env.get_joint_state()[:6] if language else env.get_ee_pose()
-            frame = {'observation.state': torch.as_tensor(state, dtype=torch.float32).unsqueeze(0),
-                     'task': [task]}
-            cameras = {'agent': agent, 'wrist': wrist}
-            for k in image_keys:
-                rgb = cameras[roles[k]]
-                frame[k] = torch.from_numpy(observation_image(rgb)).permute(2, 0, 1).float().div(255).unsqueeze(0)
-            with torch.inference_mode():
-                action = post(model.select_action(pre(frame)))[0].cpu().numpy()
+            start = time.perf_counter()
+            action = select_action(observation_image(agent), observation_image(wrist), state, task)
+            select_times.append(time.perf_counter() - start)
             env.step(action)
             for _ in range(max(1, round(period / env.env.model.opt.timestep))):
                 env.step_env()
             env.render()
             executed += 1
             successes = successes + 1 if env.check_success() else 0
+            placed |= successes >= 10
+            if apple_id is not None:
+                max_apple_lift = max(max_apple_lift, float(env.env.data.xipos[apple_id, 2]) - initial_apple_z)
             next_tick += period
             delay = next_tick - time.perf_counter()
             if delay > 0:
@@ -504,4 +542,9 @@ def rollout(checkpoint, root='demo_data_example_v3', language=False, steps=200, 
     finally:
         env.env.close_viewer()
 
-    return {'robot': robot, 'policy_type': policy_type, 'task': task, 'steps_executed': executed, 'success': successes >= 10}
+    result = {'robot': robot, 'policy_type': policy_type, 'task': task, 'steps_executed': executed, 'success': successes >= 10}
+    if robot == 'piper_x':
+        result.update(seed=seed, placed_during_rollout=placed, max_apple_lift_m=max_apple_lift)
+        if select_times:
+            result['action_selection_p95_ms'] = float(np.percentile(select_times, 95) * 1000)
+    return result
